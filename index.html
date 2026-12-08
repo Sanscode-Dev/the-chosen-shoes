@@ -308,6 +308,33 @@
           </div>
         </div>
 
+        <!-- Selector de zona de entrega / flete -->
+        <div>
+          <span class="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-2">
+            Zona de entrega (Delivery)
+          </span>
+          <div class="grid grid-cols-2 gap-2" id="modal-delivery-options">
+            <button
+              type="button"
+              data-delivery="base"
+              aria-pressed="true"
+              class="delivery-btn px-3 py-2.5 rounded-xl border text-left transition cursor-pointer bg-neon/15 border-neon text-offwhite"
+            >
+              <span class="text-xs font-bold block text-neon">Zona estándar</span>
+              <span class="text-[11px] text-zinc-300 block">Incluido en el precio</span>
+            </button>
+            <button
+              type="button"
+              data-delivery="extendido"
+              aria-pressed="false"
+              class="delivery-btn px-3 py-2.5 rounded-xl border text-left transition cursor-pointer bg-obsidian border-white/15 text-zinc-300 hover:border-neon/50"
+            >
+              <span class="text-xs font-bold block">Zona lejana</span>
+              <span class="text-[11px] text-zinc-400 block">+$5.00 USD flete extra</span>
+            </button>
+          </div>
+        </div>
+
         <!-- Selector de talla dentro del modal -->
         <div>
           <div class="flex items-center justify-between mb-2">
@@ -417,12 +444,19 @@
     const TASA_CAMBIO_BS = 54.50;
 
     // 2. Fecha visible de actualización en la cabecera.
-    const FECHA_ACTUALIZACION = "07/12/2026";
+    const FECHA_ACTUALIZACION = "08/12/2026";
 
     // 3. Tu número de WhatsApp en formato internacional (58 + número sin el 0 inicial).
     const WHATSAPP_NUMERO = "584121851726";
 
-    // 4. Tallas estándar sugeridas cuando un producto aún tiene tallas: []
+    // 4. Regla de precios (Ganancia + Flete / Delivery):
+    //    Precio mostrado = precioBaseUSD (grupo) + MARGEN_GANANCIA_USD + FLETE_BASE_USD
+    //    Si el cliente elige "Zona lejana" en el modal, se aplica FLETE_EXTENDIDO_USD ($10).
+    const MARGEN_GANANCIA_USD = 5;
+    const FLETE_BASE_USD = 5;
+    const FLETE_EXTENDIDO_USD = 10;
+
+    // 5. Tallas estándar sugeridas cuando un producto aún tiene tallas: []
     const TALLAS_CONSULTA_DEFECTO = ["37", "38", "39", "40", "41", "42", "43", "44"];
 
     /* =====================================================================
@@ -527,6 +561,7 @@
       tallasSeleccionadasPorProducto: {},
       productoEnModal: null,
       tallaEnModal: null,
+      tipoDeliveryModal: "base", // "base" (+$5) | "extendido" (+$10)
     };
 
     // Referencias DOM
@@ -564,6 +599,7 @@
     const modalSizeOptions = document.getElementById("modal-size-options");
     const modalSizeBadge = document.getElementById("modal-size-badge");
     const modalSizeError = document.getElementById("modal-size-error");
+    const modalDeliveryOptions = document.getElementById("modal-delivery-options");
 
     const whatsappForm = document.getElementById("whatsapp-form");
     const inputNombre = document.getElementById("input-nombre");
@@ -585,7 +621,22 @@
        💰 UTILIDADES
        ===================================================================== */
     function hasPrice(producto) {
-      return typeof producto.precioUSD === "number" && !Number.isNaN(producto.precioUSD);
+      return (
+        (typeof producto.precioBaseUSD === "number" && !Number.isNaN(producto.precioBaseUSD)) ||
+        (typeof producto.precioUSD === "number" && !Number.isNaN(producto.precioUSD))
+      );
+    }
+
+    function getPrecioFinalUSD(producto, tipoDelivery = "base") {
+      if (typeof producto.precioBaseUSD === "number" && !Number.isNaN(producto.precioBaseUSD)) {
+        const flete = tipoDelivery === "extendido" ? FLETE_EXTENDIDO_USD : FLETE_BASE_USD;
+        return producto.precioBaseUSD + MARGEN_GANANCIA_USD + flete;
+      }
+      if (typeof producto.precioUSD === "number" && !Number.isNaN(producto.precioUSD)) {
+        const extraZona = tipoDelivery === "extendido" ? (FLETE_EXTENDIDO_USD - FLETE_BASE_USD) : 0;
+        return producto.precioUSD + extraZona;
+      }
+      return null;
     }
 
     function formatUSD(monto) {
@@ -805,27 +856,37 @@
                   </p>
 
                   <!-- Precio bimoneda o pendiente -->
-                  <div class="mt-3 pt-3 border-t border-white/10 flex items-center justify-between gap-2">
+                  <div class="mt-3 pt-3 border-t border-white/10">
                     ${
                       tienePrecio
-                        ? `
-                          <div class="flex items-baseline gap-1">
-                            <span class="font-display text-2xl font-bold text-neon tracking-tight">
-                              $${formatUSD(producto.precioUSD)}
-                            </span>
-                            <span class="text-[11px] font-semibold text-zinc-400">USD</span>
-                          </div>
-                          <span class="text-xs sm:text-sm font-semibold text-offwhite bg-obsidian px-2.5 py-1 rounded-lg border border-white/10">
-                            Bs. ${formatBS(producto.precioUSD)}
-                          </span>
-                        `
+                        ? (() => {
+                            const precioCardUSD = getPrecioFinalUSD(producto, "base");
+                            return `
+                              <div class="flex items-center justify-between gap-2">
+                                <div class="flex items-baseline gap-1">
+                                  <span class="font-display text-2xl font-bold text-neon tracking-tight">
+                                    $${formatUSD(precioCardUSD)}
+                                  </span>
+                                  <span class="text-[11px] font-semibold text-zinc-400">USD</span>
+                                </div>
+                                <span class="text-xs sm:text-sm font-semibold text-offwhite bg-obsidian px-2.5 py-1 rounded-lg border border-white/10">
+                                  Bs. ${formatBS(precioCardUSD)}
+                                </span>
+                              </div>
+                              <p class="text-[10px] text-zinc-400 mt-1">
+                                Incluye envío estándar (+$${FLETE_EXTENDIDO_USD - FLETE_BASE_USD} adicional según zona)
+                              </p>
+                            `;
+                          })()
                         : `
-                          <span class="text-xs font-semibold text-zinc-300">
-                            Precio en $ / Bs.
-                          </span>
-                          <span class="text-[11px] font-bold text-neon bg-forest/30 border border-neon/30 px-2.5 py-1 rounded-lg">
-                            Por confirmar
-                          </span>
+                          <div class="flex items-center justify-between gap-2">
+                            <span class="text-xs font-semibold text-zinc-300">
+                              Precio en $ / Bs.
+                            </span>
+                            <span class="text-[11px] font-bold text-neon bg-forest/30 border border-neon/30 px-2.5 py-1 rounded-lg">
+                              Por confirmar
+                            </span>
+                          </div>
                         `
                     }
                   </div>
@@ -927,12 +988,39 @@
         .join("");
     }
 
+    function updateModalPriceDisplay() {
+      const producto = state.productoEnModal;
+      if (!producto) return;
+
+      if (hasPrice(producto)) {
+        const totalUSD = getPrecioFinalUSD(producto, state.tipoDeliveryModal);
+        modalShoeUsd.textContent = `$${formatUSD(totalUSD)}`;
+        modalShoeBs.textContent = `Bs. ${formatBS(totalUSD)}`;
+      } else {
+        modalShoeUsd.textContent = "Precio por confirmar";
+        modalShoeBs.textContent = "";
+      }
+
+      modalDeliveryOptions.querySelectorAll(".delivery-btn").forEach((btn) => {
+        const isSelected = btn.dataset.delivery === state.tipoDeliveryModal;
+        btn.setAttribute("aria-pressed", String(isSelected));
+        if (isSelected) {
+          btn.className = "delivery-btn px-3 py-2.5 rounded-xl border text-left transition cursor-pointer bg-neon/15 border-neon text-offwhite";
+          btn.querySelector("span:first-child").className = "text-xs font-bold block text-neon";
+        } else {
+          btn.className = "delivery-btn px-3 py-2.5 rounded-xl border text-left transition cursor-pointer bg-obsidian border-white/15 text-zinc-300 hover:border-neon/50";
+          btn.querySelector("span:first-child").className = "text-xs font-bold block";
+        }
+      });
+    }
+
     function openRequestModal(productId) {
       const producto = PRODUCTOS.find((p) => p.id === productId);
       if (!producto) return;
 
       state.productoEnModal = producto;
       state.tallaEnModal = state.tallasSeleccionadasPorProducto[productId] || null;
+      state.tipoDeliveryModal = "base";
 
       modalShoeImg.src = producto.imagen;
       modalShoeImg.alt = `${producto.marca} ${producto.modelo}`;
@@ -944,13 +1032,7 @@
       modalShoeName.textContent = producto.modelo;
       modalShoeDetail.textContent = producto.detalle;
 
-      if (hasPrice(producto)) {
-        modalShoeUsd.textContent = `$${formatUSD(producto.precioUSD)}`;
-        modalShoeBs.textContent = `Bs. ${formatBS(producto.precioUSD)}`;
-      } else {
-        modalShoeUsd.textContent = "Precio por confirmar";
-        modalShoeBs.textContent = "";
-      }
+      updateModalPriceDisplay();
 
       clearFormErrors();
       waFallbackBox.classList.add("hidden");
@@ -1048,6 +1130,14 @@
       }
     });
 
+    // Selector de zona de entrega en el modal
+    modalDeliveryOptions.addEventListener("click", (e) => {
+      const btn = e.target.closest(".delivery-btn");
+      if (!btn || !state.productoEnModal) return;
+      state.tipoDeliveryModal = btn.dataset.delivery;
+      updateModalPriceDisplay();
+    });
+
     // Tallas dentro del modal
     modalSizeOptions.addEventListener("click", (e) => {
       const btn = e.target.closest("[data-modal-size]");
@@ -1114,9 +1204,11 @@
       if (hasError) return;
 
       const producto = state.productoEnModal;
-      const lineaPrecio = hasPrice(producto)
-        ? `💵 Precio: $${formatUSD(producto.precioUSD)} / Bs. ${formatBS(producto.precioUSD)}`
-        : "💵 Precio: Por confirmar";
+      const zonaTxt = state.tipoDeliveryModal === "extendido" ? "Delivery zona lejana" : "Delivery estándar";
+      const totalUSD = getPrecioFinalUSD(producto, state.tipoDeliveryModal);
+      const lineaPrecio = totalUSD !== null
+        ? `💵 Precio: $${formatUSD(totalUSD)} / Bs. ${formatBS(totalUSD)} (${zonaTxt})`
+        : `💵 Precio: Por confirmar (${zonaTxt})`;
 
       const mensaje = [
         "Hola, quiero verificar disponibilidad:",
