@@ -1,0 +1,1154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0F0F0F" />
+  <meta name="description" content="the chosen shoes — Catálogo deportivo multimarca. Selecciona tu marca favorita, consulta disponibilidad, tallas y precios en $ y Bs. directo por WhatsApp." />
+  <title>the chosen shoes | Catálogo Deportivo Multimarca</title>
+
+  <!-- Tipografía deportiva moderna -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS v3 vía CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            display: ['Space Grotesk', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#0F0F0F',     /* Negro base de paleta */
+            charcoal: '#202020',     /* Superficies elevadas */
+            neon: '#5DD62C',         /* Verde neón principal */
+            forest: '#337418',       /* Verde bosque secundario */
+            offwhite: '#F8F8F8',     /* Blanco crema de lectura */
+          },
+          boxShadow: {
+            card: '0 8px 24px -6px rgba(0, 0, 0, 0.45)',
+            glow: '0 0 0 1px rgba(93, 214, 44, 0.35), 0 10px 28px -8px rgba(93, 214, 44, 0.2)',
+            sheet: '0 -12px 40px rgba(0, 0, 0, 0.65)',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(10px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-fade-up {
+      animation: fadeSlideUp 0.22s ease-out both;
+    }
+
+    @keyframes sheetSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(28px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .animate-sheet-in {
+      animation: sheetSlideUp 0.24s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-offwhite font-sans antialiased selection:bg-neon selection:text-obsidian min-h-screen flex flex-col">
+
+  <!-- =========================================================
+       1. CABECERA PRINCIPAL (LOGO + TASA DEL DÍA)
+       ========================================================= -->
+  <header class="bg-obsidian/95 backdrop-blur-md border-b border-white/10 sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <!-- Identidad de la tienda (tocar vuelve a la vista inicial de marcas) -->
+      <button
+        type="button"
+        id="header-home-btn"
+        class="flex items-center gap-2.5 group focus:outline-none text-left cursor-pointer"
+        aria-label="Volver al inicio de marcas — the chosen shoes"
+      >
+        <span class="w-9 h-9 rounded-xl bg-neon text-obsidian flex items-center justify-center shrink-0 shadow-sm group-active:scale-95 transition-transform">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M3 16h18v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2Z" />
+            <path d="M4 16V9.5a1.5 1.5 0 0 1 2.4-1.2L9 10.2a4 4 0 0 0 4.8 0l1.4-1a2 2 0 0 1 2.8.4l2.4 3.4A3 3 0 0 1 21 15v1" />
+          </svg>
+        </span>
+        <div class="leading-tight">
+          <span class="font-display font-bold tracking-tight text-base sm:text-lg lowercase block text-offwhite">
+            the chosen shoes
+          </span>
+          <span class="text-[10px] uppercase tracking-widest text-neon font-semibold block">
+            Sneaker Boutique
+          </span>
+        </div>
+      </button>
+
+      <!-- Indicador discreto de tasa de cambio / fecha -->
+      <div class="text-right shrink-0">
+        <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-charcoal border border-white/10 text-[11px] sm:text-xs font-medium text-offwhite">
+          <span class="w-1.5 h-1.5 rounded-full bg-neon animate-pulse" aria-hidden="true"></span>
+          <span>Tasa: <strong id="header-tasa" class="text-neon font-semibold">Bs. 0,00</strong></span>
+        </div>
+        <p id="header-fecha" class="text-[10px] text-zinc-400 mt-1 pr-1">
+          Act. --/--/----
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       2. VISTA INICIAL: SELECTOR VISUAL POR LOGOS DE MARCAS
+       ========================================================= -->
+  <section id="brand-landing-view" class="flex-1 relative overflow-hidden">
+    <!-- Resplandor sutil con la paleta verde (#337418 / #5DD62C) -->
+    <div class="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 w-[380px] h-[220px] rounded-full bg-forest/25 blur-3xl" aria-hidden="true"></div>
+
+    <div class="relative max-w-6xl mx-auto px-4 pt-6 pb-14">
+      <div class="text-center max-w-lg mx-auto mb-6">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-charcoal border border-neon/30 text-neon text-[11px] font-semibold tracking-wide uppercase mb-3">
+          Catálogo Digital Interactivo
+        </span>
+        <h1 class="font-display text-2xl sm:text-3xl font-bold text-offwhite tracking-tight">
+          Selecciona tu marca
+        </h1>
+        <p class="text-xs sm:text-sm text-zinc-400 mt-1.5">
+          Toca un logo para ver únicamente los modelos disponibles de esa marca
+        </p>
+      </div>
+
+      <!-- Cuadrícula de Logos de Marcas -->
+      <div id="brand-landing-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-4">
+        <!-- Renderizado dinámico -->
+      </div>
+
+      <!-- Acceso secundario para explorar todo el inventario -->
+      <div class="mt-7 text-center">
+        <button
+          type="button"
+          id="view-all-from-home-btn"
+          class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-charcoal hover:bg-forest/30 border border-white/15 hover:border-neon/50 text-offwhite text-xs sm:text-sm font-semibold transition active:scale-95 cursor-pointer"
+        >
+          <span>Ver todo el catálogo</span>
+          <span id="home-total-badge" class="px-2 py-0.5 rounded-md bg-neon text-obsidian font-bold text-xs">0</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. VISTA DE CATÁLOGO FILTRADO POR MARCA
+       ========================================================= -->
+  <section id="catalog-view" class="hidden flex-1 flex-col">
+    <!-- Barra sticky rápida para cambiar de marca o volver al inicio -->
+    <nav aria-label="Cambiar de marca" class="sticky top-[61px] z-30 bg-obsidian/95 backdrop-blur-md border-b border-white/10">
+      <div class="max-w-6xl mx-auto px-3 sm:px-4 py-2.5 flex items-center gap-2">
+        <button
+          type="button"
+          id="back-to-brands-btn"
+          class="shrink-0 h-11 px-3 rounded-xl bg-charcoal hover:bg-forest/30 border border-white/15 text-offwhite text-xs font-semibold flex items-center gap-1.5 transition active:scale-95 cursor-pointer"
+          aria-label="Volver a todos los logos de marcas"
+        >
+          <svg class="w-4 h-4 text-neon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m15 18-6-6 6-6" />
+          </svg>
+          <span>Marcas</span>
+        </button>
+
+        <div id="brand-filter-bar" class="flex items-center gap-2 overflow-x-auto no-scrollbar flex-1 py-0.5">
+          <!-- Botones rápidos de marcas renderizados por JS -->
+        </div>
+      </div>
+    </nav>
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 pt-4 pb-14">
+      <!-- Encabezado de marca + buscador -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
+        <div class="flex items-center justify-between gap-2">
+          <div>
+            <h2 id="catalog-heading" class="font-display text-xl sm:text-2xl font-bold text-offwhite tracking-tight">
+              Modelos
+            </h2>
+            <p class="text-xs text-zinc-400">
+              Elige tu talla y solicita disponibilidad por WhatsApp
+            </p>
+          </div>
+          <span id="catalog-count" class="sm:hidden shrink-0 text-xs font-bold px-2.5 py-1 rounded-lg bg-forest/30 border border-neon/30 text-neon">
+            0 modelos
+          </span>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+          <div class="relative flex-1 sm:w-64">
+            <svg class="w-4 h-4 text-zinc-400 absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              type="search"
+              id="catalog-search"
+              placeholder="Buscar modelo o color..."
+              class="w-full pl-9 pr-3 py-2 rounded-xl bg-charcoal border border-white/10 text-xs sm:text-sm text-offwhite placeholder:text-zinc-500 focus:outline-none focus:border-neon focus:ring-1 focus:ring-neon transition"
+            />
+          </div>
+          <span id="catalog-count-desktop" class="hidden sm:inline-flex shrink-0 text-xs font-bold px-3 py-2 rounded-xl bg-forest/30 border border-neon/30 text-neon">
+            0 modelos
+          </span>
+        </div>
+      </div>
+
+      <!-- Cuadrícula de productos -->
+      <div id="catalog-grid" aria-live="polite" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+        <!-- Tarjetas inyectadas por JS -->
+      </div>
+
+      <!-- Estado vacío si la búsqueda no arroja coincidencias -->
+      <div id="empty-state" class="hidden text-center py-14 px-6 bg-charcoal rounded-2xl border border-white/10 shadow-card">
+        <p class="font-display text-base font-bold text-offwhite mb-1">No encontramos coincidencias</p>
+        <p class="text-sm text-zinc-400 mb-4">Prueba limpiando el texto de búsqueda o cambiando de marca.</p>
+        <button type="button" id="reset-filter-btn" class="px-4 py-2.5 rounded-xl bg-neon text-obsidian text-sm font-bold active:scale-95 transition cursor-pointer">
+          Limpiar búsqueda
+        </button>
+      </div>
+    </main>
+  </section>
+
+  <!-- Pie de página limpio -->
+  <footer class="bg-obsidian border-t border-white/10 py-5 px-4 text-center">
+    <p class="text-xs font-semibold text-offwhite font-display lowercase">the chosen shoes</p>
+    <p class="text-[11px] text-zinc-500 mt-1">
+      Catálogo móvil optimizado para pedidos directos por WhatsApp.
+    </p>
+  </footer>
+
+  <!-- =========================================================
+       4. MODAL / BOTTOM SHEET DE SOLICITUD DE DISPONIBILIDAD
+       ========================================================= -->
+  <div
+    id="request-modal"
+    class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/75 backdrop-blur-xs p-0 sm:p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+  >
+    <div id="modal-backdrop" class="absolute inset-0"></div>
+
+    <div class="relative z-10 w-full sm:max-w-md bg-charcoal text-offwhite border border-white/15 rounded-t-3xl sm:rounded-2xl shadow-sheet overflow-hidden animate-sheet-in max-h-[92vh] flex flex-col">
+      <!-- Indicador visual móvil -->
+      <div class="sm:hidden flex justify-center pt-2.5 pb-1">
+        <span class="w-10 h-1 rounded-full bg-zinc-600" aria-hidden="true"></span>
+      </div>
+
+      <!-- Cabecera Modal -->
+      <div class="px-5 pt-3 pb-3 border-b border-white/10 flex items-center justify-between">
+        <div>
+          <h2 id="modal-title" class="font-display text-base sm:text-lg font-bold text-offwhite">
+            Solicitar disponibilidad
+          </h2>
+          <p class="text-xs text-zinc-400">Respuesta directa a tu WhatsApp</p>
+        </div>
+        <button
+          type="button"
+          id="close-modal-btn"
+          aria-label="Cerrar ventana"
+          class="w-9 h-9 rounded-full bg-obsidian hover:bg-white/10 text-zinc-300 flex items-center justify-center transition active:scale-95 cursor-pointer"
+        >
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18" />
+            <path d="m6 6 12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Cuerpo -->
+      <div class="p-5 overflow-y-auto space-y-4">
+        <!-- Mini-resumen del zapato -->
+        <div class="flex gap-3.5 p-3 rounded-2xl bg-obsidian border border-white/10 items-center">
+          <img
+            id="modal-shoe-img"
+            src=""
+            alt=""
+            class="w-20 h-20 rounded-xl object-cover bg-charcoal border border-white/10 shrink-0"
+          />
+          <div class="min-w-0 flex-1">
+            <span id="modal-shoe-brand" class="text-[11px] font-bold uppercase tracking-wider text-neon block">
+              Marca
+            </span>
+            <p id="modal-shoe-name" class="font-display font-bold text-sm sm:text-base text-offwhite truncate">
+              Modelo
+            </p>
+            <p id="modal-shoe-detail" class="text-[11px] text-zinc-400 truncate"></p>
+            <div class="mt-1 flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+              <span id="modal-shoe-usd" class="font-display font-bold text-sm text-neon"></span>
+              <span id="modal-shoe-bs" class="text-xs font-medium text-zinc-300"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Selector de talla dentro del modal -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <label id="modal-size-label" class="text-xs font-bold uppercase tracking-wider text-zinc-300">
+              Talla seleccionada <span class="text-neon">*</span>
+            </label>
+            <span id="modal-size-badge" class="text-xs font-semibold text-neon"></span>
+          </div>
+          <div id="modal-size-options" class="flex flex-wrap gap-1.5">
+            <!-- Tallas inyectadas dinámicamente -->
+          </div>
+          <p id="modal-size-error" class="hidden text-xs font-medium text-rose-400 mt-1.5">
+            Por favor selecciona la talla que buscas antes de enviar.
+          </p>
+        </div>
+
+        <!-- Formulario -->
+        <form id="whatsapp-form" novalidate class="space-y-3">
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="input-nombre" class="block text-xs font-semibold text-zinc-300 mb-1">
+                Nombre <span class="text-neon">*</span>
+              </label>
+              <input
+                type="text"
+                id="input-nombre"
+                name="nombre"
+                autocomplete="given-name"
+                placeholder="Ej. Carlos"
+                required
+                class="w-full px-3.5 py-2.5 rounded-xl border border-white/15 bg-obsidian text-sm text-offwhite placeholder:text-zinc-500 focus:outline-none focus:ring-2 focus:ring-neon focus:border-neon transition"
+              />
+              <p id="error-nombre" class="hidden text-[11px] font-medium text-rose-400 mt-1">Ingresa tu nombre.</p>
+            </div>
+
+            <div>
+              <label for="input-apellido" class="block text-xs font-semibold text-zinc-300 mb-1">
+                Apellido <span class="text-neon">*</span>
+              </label>
+              <input
+                type="text"
+                id="input-apellido"
+                name="apellido"
+                autocomplete="family-name"
+                placeholder="Ej. Mendoza"
+                required
+                class="w-full px-3.5 py-2.5 rounded-xl border border-white/15 bg-obsidian text-sm text-offwhite placeholder:text-zinc-500 focus:outline-none focus:ring-2 focus:ring-neon focus:border-neon transition"
+              />
+              <p id="error-apellido" class="hidden text-[11px] font-medium text-rose-400 mt-1">Ingresa tu apellido.</p>
+            </div>
+          </div>
+
+          <div>
+            <label for="input-telefono" class="block text-xs font-semibold text-zinc-300 mb-1">
+              Número telefónico <span class="text-neon">*</span>
+            </label>
+            <input
+              type="tel"
+              id="input-telefono"
+              name="telefono"
+              inputmode="tel"
+              autocomplete="tel"
+              placeholder="Ej. 0412 1851726"
+              required
+              class="w-full px-3.5 py-2.5 rounded-xl border border-white/15 bg-obsidian text-sm text-offwhite placeholder:text-zinc-500 focus:outline-none focus:ring-2 focus:ring-neon focus:border-neon transition"
+            />
+            <p id="error-telefono" class="hidden text-[11px] font-medium text-rose-400 mt-1">Ingresa un número válido (mínimo 7 dígitos).</p>
+          </div>
+
+          <button
+            type="submit"
+            class="w-full mt-2 py-3.5 px-4 rounded-xl bg-neon hover:brightness-105 active:scale-[0.99] text-obsidian font-display font-bold text-sm sm:text-base flex items-center justify-center gap-2 shadow-glow transition cursor-pointer"
+          >
+            <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2Zm5.8 14.12c-.24.68-1.41 1.3-1.95 1.38-.5.07-1.13.1-1.82-.12-.42-.13-.96-.31-1.65-.61-2.9-1.25-4.79-4.18-4.94-4.38-.14-.2-1.18-1.57-1.18-3 0-1.42.74-2.12 1.01-2.41.27-.29.59-.36.79-.36h.57c.18 0 .43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.32-.3.5-.15.17-.31.38-.44.51-.15.15-.3.31-.13.61.18.3.78 1.28 1.67 2.08 1.15 1.02 2.11 1.34 2.41 1.49.3.15.48.13.66-.07.18-.2.76-.88.96-1.18.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.97.3.15.5.22.57.35.07.12.07.72-.17 1.4Z" />
+            </svg>
+            <span>Enviar solicitud por WhatsApp</span>
+          </button>
+
+          <div id="wa-fallback-box" class="hidden pt-1 text-center">
+            <p class="text-xs text-zinc-400 mb-1.5">Si no se abrió WhatsApp automáticamente:</p>
+            <a
+              id="wa-fallback-link"
+              href="#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 text-xs font-bold text-neon underline"
+            >
+              Toca aquí para abrir el chat en WhatsApp →
+            </a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       5. DATOS DEL CATÁLOGO + LÓGICA DE NAVEGACIÓN Y WHATSAPP
+       ========================================================= -->
+  <script src="catalog-data.js"></script>
+  <script>
+    /* =====================================================================
+       ⚙️ CONFIGURACIÓN GLOBAL DE LA TIENDA (FÁCIL ADMINISTRACIÓN)
+       ===================================================================== */
+
+    // 1. Tasa de cambio del día (Bs. por cada $1 USD).
+    const TASA_CAMBIO_BS = 54.50;
+
+    // 2. Fecha visible de actualización en la cabecera.
+    const FECHA_ACTUALIZACION = "07/12/2026";
+
+    // 3. Tu número de WhatsApp en formato internacional (58 + número sin el 0 inicial).
+    const WHATSAPP_NUMERO = "584121851726";
+
+    // 4. Tallas estándar sugeridas cuando un producto aún tiene tallas: []
+    const TALLAS_CONSULTA_DEFECTO = ["37", "38", "39", "40", "41", "42", "43", "44"];
+
+    /* =====================================================================
+       🏷️ LOGOS OFICIALES DE MARCAS (SVG DE ALTA NITIDEZ)
+       ===================================================================== */
+    const MARCAS = [
+      {
+        id: "Jordan",
+        nombre: "Jordan",
+        subtitulo: "Retro & Basket",
+        svg: `<svg class="w-8 h-8" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M18.6 4.2a1.7 1.7 0 1 1-1.7-1.7 1.7 1.7 0 0 1 1.7 1.7Zm-9.9.9a1.8 1.8 0 1 0 1.8 1.8A1.8 1.8 0 0 0 8.7 5.1Zm12.4 4.2-3.4-.6-2.5 2.7-4-3.7-.9.9 3.6 4.2-1.8 4.4-4.7 6.8 1.3.8 4.4-5.5 2.1-2.5 2 3.2-1.1 5.6 1.5.2 1.6-6.5-2.3-4 2.1-2.5 3.6.7.2-1.2-2.7-1.1Z"/></svg>`,
+      },
+      {
+        id: "Adidas",
+        nombre: "Adidas",
+        subtitulo: "Originals & Adizero",
+        svg: `<svg class="w-9 h-7" viewBox="0 0 36 24" fill="currentColor" aria-hidden="true"><path d="M5.5 21 2 15l4.4-2.5L11.2 21H5.5Zm9.3 0L9.2 11.4l4.4-2.5L20.5 21h-5.7Zm9.4 0-7.7-13.3 4.4-2.5L29.9 21h-5.7Z"/></svg>`,
+      },
+      {
+        id: "Nike",
+        nombre: "Nike",
+        subtitulo: "SB Dunk & Air Max",
+        svg: `<svg class="w-10 h-7" viewBox="0 0 64 24" fill="currentColor" aria-hidden="true"><path d="M18.2 19.8c-4.2 0-7.4-1.8-8.8-5.1-.7-1.7-.7-4 .2-6.5.6-1.7 1.9-3.9 3.6-6-.5 1.7-.9 3.7-.3 5.5.8 2.4 3.2 3.8 6.9 3.8 2.5 0 5.5-.7 9.4-1.8L58 1.5 24.4 17.6c-2.3 1.1-4.4 2.2-6.2 2.2Z"/></svg>`,
+      },
+      {
+        id: "On Running",
+        nombre: "On Running",
+        subtitulo: "Cloud & Loewe",
+        svg: `<svg class="w-8 h-7" viewBox="0 0 36 28" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><circle cx="13" cy="15" r="7.5"/><path d="M13 4.5v3M23.5 11.5c2.2 0 4 1.8 4 4v5.5M23.5 15.2a4 4 0 0 1 7.8 0V21"/></svg>`,
+      },
+      {
+        id: "Crocs",
+        nombre: "Crocs",
+        subtitulo: "Ediciones Especiales",
+        svg: `<svg class="w-9 h-7" viewBox="0 0 40 24" fill="currentColor" aria-hidden="true"><path d="M7 15.5c0-4.4 4.2-8 10.5-8 5.2 0 11.2 2.2 15.5 6.2 1 .9 1.6 2 1.2 3-.4 1-1.9 1.6-4.2 1.6H11c-2.4 0-4-1.2-4-2.8Zm6.5-3.2a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6Zm4.8-.6a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6Zm4.8.7a1.3 1.3 0 1 0 0 2.6 1.3 1.3 0 0 0 0-2.6Z"/></svg>`,
+      },
+      {
+        id: "New Balance",
+        nombre: "New Balance",
+        subtitulo: "Running & Trail",
+        svg: `<svg class="w-9 h-7" viewBox="0 0 40 24" fill="currentColor" aria-hidden="true"><path d="M5 19 8.8 5h4.1l3.3 8.1L18.4 5h4l-3.8 14h-4l-3.4-8.3L9 19H5Zm17.6 0L26.4 5h6.5c3 0 4.6 1.3 4 3.6-.4 1.5-1.5 2.5-3 2.9 1.4.5 2.1 1.7 1.7 3.4-.6 2.5-2.8 4.1-6.2 4.1h-6.8Zm5-8.7h2.7c1.2 0 2-.5 2.2-1.3.2-.8-.3-1.3-1.4-1.3h-2.8l-.7 2.6Zm-1.4 5.8h3c1.4 0 2.3-.5 2.6-1.5.2-.9-.3-1.5-1.7-1.5h-3.1l-.8 3Z"/></svg>`,
+      },
+      {
+        id: "ASICS",
+        nombre: "ASICS",
+        subtitulo: "GEL-NYC Series",
+        svg: `<svg class="w-8 h-7" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 4.5C12.5 4.5 6.5 9.8 6.5 15c0 3.3 2.5 5 5.8 5 4.8 0 9.7-4.1 13.2-10.8-2.6 2.3-5.8 3.6-8.9 3.6-2.8 0-4.4-1.4-3.7-3.6.7-2.2 3.3-4.7 6.6-4.7Z"/></svg>`,
+      },
+      {
+        id: "Onitsuka Tiger",
+        nombre: "Onitsuka Tiger",
+        subtitulo: "Mexico 66 Heritage",
+        svg: `<svg class="w-9 h-7" viewBox="0 0 36 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true"><path d="M4 17 15 6M10 19 22 6M5 10.5h22M7 14.5h23"/></svg>`,
+      },
+      {
+        id: "Timberland",
+        nombre: "Timberland",
+        subtitulo: "Outdoor & Trail",
+        svg: `<svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 17V8m0 3-3-2m3 4 3-2m-3 5-3.5-1.5"/></svg>`,
+      },
+      {
+        id: "Fessura",
+        nombre: "Fessura",
+        subtitulo: "Elastic Band Slip-On",
+        svg: `<svg class="w-8 h-7" viewBox="0 0 32 24" fill="currentColor" aria-hidden="true"><path d="M7 5h18l-2 4H12.5l-1 3H21l-1.8 3.8H10.5L8.6 20H4.5L7 5Z"/></svg>`,
+      },
+      {
+        id: "Vans",
+        nombre: "Vans",
+        subtitulo: "Knu Skool Skate",
+        svg: `<svg class="w-9 h-7" viewBox="0 0 40 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h6l4.5 11L20 7h15M24 12.5h9"/></svg>`,
+      },
+      {
+        id: "Converse",
+        nombre: "Converse",
+        subtitulo: "Chuck Taylor Lift",
+        svg: `<svg class="w-7 h-7" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.5 5.4 5.9.7-4.4 4 1.2 5.9L12 16.1 6.8 19l1.2-5.9-4.4-4 5.9-.7L12 3Z"/></svg>`,
+      },
+      {
+        id: "Prada",
+        nombre: "Prada",
+        subtitulo: "Re-Nylon Milano",
+        svg: `<svg class="w-8 h-7" viewBox="0 0 32 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h24L16 21 4 5Z"/><path d="M12.5 9.5h7L16 15l-3.5-5.5Z"/></svg>`,
+      },
+      {
+        id: "Otras Marcas",
+        nombre: "Otras Marcas",
+        subtitulo: "Polo Club & Skate",
+        svg: `<svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 20 7.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="M12 12 20 7.5M12 12v9M12 12 4 7.5"/></svg>`,
+      },
+    ];
+
+    const PRODUCTOS = window.CATALOG_PRODUCTS || [];
+
+    /* =====================================================================
+       🔧 ESTADO INTERNO
+       ===================================================================== */
+    const state = {
+      vista: "brands", // "brands" (primera vista) | "catalog" (filtrada por marca)
+      marcaActiva: null,
+      busqueda: "",
+      tallasSeleccionadasPorProducto: {},
+      productoEnModal: null,
+      tallaEnModal: null,
+    };
+
+    // Referencias DOM
+    const headerHomeBtn = document.getElementById("header-home-btn");
+    const headerTasaEl = document.getElementById("header-tasa");
+    const headerFechaEl = document.getElementById("header-fecha");
+
+    const brandLandingView = document.getElementById("brand-landing-view");
+    const brandLandingGrid = document.getElementById("brand-landing-grid");
+    const viewAllFromHomeBtn = document.getElementById("view-all-from-home-btn");
+    const homeTotalBadge = document.getElementById("home-total-badge");
+
+    const catalogView = document.getElementById("catalog-view");
+    const backToBrandsBtn = document.getElementById("back-to-brands-btn");
+    const brandFilterBarEl = document.getElementById("brand-filter-bar");
+    const catalogHeadingEl = document.getElementById("catalog-heading");
+    const catalogCountEl = document.getElementById("catalog-count");
+    const catalogCountDesktopEl = document.getElementById("catalog-count-desktop");
+    const catalogSearchEl = document.getElementById("catalog-search");
+    const catalogGridEl = document.getElementById("catalog-grid");
+    const emptyStateEl = document.getElementById("empty-state");
+    const resetFilterBtn = document.getElementById("reset-filter-btn");
+
+    // Referencias Modal
+    const modalEl = document.getElementById("request-modal");
+    const modalBackdropEl = document.getElementById("modal-backdrop");
+    const closeModalBtn = document.getElementById("close-modal-btn");
+    const modalShoeImg = document.getElementById("modal-shoe-img");
+    const modalShoeBrand = document.getElementById("modal-shoe-brand");
+    const modalShoeName = document.getElementById("modal-shoe-name");
+    const modalShoeDetail = document.getElementById("modal-shoe-detail");
+    const modalShoeUsd = document.getElementById("modal-shoe-usd");
+    const modalShoeBs = document.getElementById("modal-shoe-bs");
+    const modalSizeLabel = document.getElementById("modal-size-label");
+    const modalSizeOptions = document.getElementById("modal-size-options");
+    const modalSizeBadge = document.getElementById("modal-size-badge");
+    const modalSizeError = document.getElementById("modal-size-error");
+
+    const whatsappForm = document.getElementById("whatsapp-form");
+    const inputNombre = document.getElementById("input-nombre");
+    const inputApellido = document.getElementById("input-apellido");
+    const inputTelefono = document.getElementById("input-telefono");
+    const errorNombre = document.getElementById("error-nombre");
+    const errorApellido = document.getElementById("error-apellido");
+    const errorTelefono = document.getElementById("error-telefono");
+    const waFallbackBox = document.getElementById("wa-fallback-box");
+    const waFallbackLink = document.getElementById("wa-fallback-link");
+
+    const FALLBACK_SHOE_SVG =
+      "data:image/svg+xml;utf8," +
+      encodeURIComponent(
+        `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none"><rect width="400" height="300" fill="#202020"/><path d="M85 190h230v18a12 12 0 0 1-12 12H97a12 12 0 0 1-12-12v-18Z" fill="#0F0F0F"/><path d="M95 190v-58a12 12 0 0 1 19.5-9.4l24.5 19.6a34 34 0 0 0 42 0l14-10.5a16 16 0 0 1 22.8 3.6l24 33.7A22 22 0 0 1 246 181v9H95Z" fill="#5DD62C" stroke="#F8F8F8" stroke-width="5"/></svg>`
+      );
+
+    /* =====================================================================
+       💰 UTILIDADES
+       ===================================================================== */
+    function hasPrice(producto) {
+      return typeof producto.precioUSD === "number" && !Number.isNaN(producto.precioUSD);
+    }
+
+    function formatUSD(monto) {
+      return Number(monto).toLocaleString("en-US", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
+      });
+    }
+
+    function formatBS(montoUSD) {
+      return (Number(montoUSD) * TASA_CAMBIO_BS).toLocaleString("es-VE", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
+      });
+    }
+
+    function escapeHTML(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function countByBrand(brandId) {
+      if (brandId === "Todas") return PRODUCTOS.length;
+      return PRODUCTOS.filter((p) => p.marca === brandId).length;
+    }
+
+    /* =====================================================================
+       🏁 VISTA 1: CUADRÍCULA INICIAL DE LOGOS DE MARCAS
+       ===================================================================== */
+    function renderBrandLandingGrid() {
+      const marcasDisponibles = MARCAS.filter((m) => countByBrand(m.id) > 0);
+      homeTotalBadge.textContent = PRODUCTOS.length;
+
+      brandLandingGrid.innerHTML = marcasDisponibles
+        .map((marca, index) => {
+          const count = countByBrand(marca.id);
+          return `
+            <button
+              type="button"
+              data-select-brand="${escapeHTML(marca.id)}"
+              class="animate-fade-up group relative bg-charcoal hover:bg-[#262626] border border-white/10 hover:border-neon/60 rounded-2xl p-4 sm:p-5 flex flex-col items-center justify-center text-center gap-2.5 transition-all cursor-pointer active:scale-[0.97] shadow-card hover:shadow-glow"
+              style="animation-delay: ${Math.min(index * 25, 250)}ms"
+            >
+              <div class="w-14 h-14 rounded-2xl bg-obsidian border border-white/10 group-hover:border-neon/50 flex items-center justify-center text-offwhite group-hover:text-neon transition-colors">
+                ${marca.svg}
+              </div>
+              <div>
+                <span class="font-display font-bold text-sm sm:text-base text-offwhite block leading-tight">
+                  ${escapeHTML(marca.nombre)}
+                </span>
+                <span class="text-[11px] text-zinc-400 block mt-0.5">
+                  ${escapeHTML(marca.subtitulo)}
+                </span>
+              </div>
+              <span class="px-2.5 py-0.5 rounded-full bg-forest/30 border border-neon/25 text-neon text-[11px] font-bold">
+                ${count} ${count === 1 ? "modelo" : "modelos"}
+              </span>
+            </button>
+          `;
+        })
+        .join("");
+    }
+
+    /* =====================================================================
+       🧭 CAMBIO ENTRE VISTA DE MARCAS Y CATÁLOGO FILTRADO
+       ===================================================================== */
+    function showBrandsView() {
+      state.vista = "brands";
+      state.marcaActiva = null;
+      state.busqueda = "";
+      catalogSearchEl.value = "";
+
+      catalogView.classList.add("hidden");
+      catalogView.classList.remove("flex");
+      brandLandingView.classList.remove("hidden");
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function openBrandCatalog(brandId) {
+      state.vista = "catalog";
+      state.marcaActiva = brandId;
+      state.busqueda = "";
+      catalogSearchEl.value = "";
+
+      brandLandingView.classList.add("hidden");
+      catalogView.classList.remove("hidden");
+      catalogView.classList.add("flex");
+
+      renderBrandFilterBar();
+      renderCatalog();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    /* =====================================================================
+       🏷️ BARRA SUPERIOR DE CAMBIO RÁPIDO DE MARCA
+       ===================================================================== */
+    function renderBrandFilterBar() {
+      const opciones = [
+        {
+          id: "Todas",
+          nombre: "Todas",
+          svg: `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>`,
+        },
+        ...MARCAS.filter((m) => countByBrand(m.id) > 0),
+      ];
+
+      brandFilterBarEl.innerHTML = opciones
+        .map((marca) => {
+          const isActive = state.marcaActiva === marca.id;
+          const count = countByBrand(marca.id);
+
+          return `
+            <button
+              type="button"
+              data-brand="${escapeHTML(marca.id)}"
+              aria-pressed="${isActive}"
+              class="brand-pill shrink-0 h-11 px-3 rounded-xl border flex items-center gap-2 transition-all cursor-pointer active:scale-95 ${
+                isActive
+                  ? "bg-neon text-obsidian border-neon font-bold shadow-glow"
+                  : "bg-charcoal text-zinc-200 border-white/10 hover:border-neon/50"
+              }"
+            >
+              <span class="${isActive ? "text-obsidian" : "text-neon"} flex items-center justify-center [&>svg]:w-5 [&>svg]:h-4">
+                ${marca.svg}
+              </span>
+              <span class="text-xs font-semibold whitespace-nowrap">
+                ${escapeHTML(marca.nombre)}
+              </span>
+              <span class="text-[10px] ${isActive ? "text-obsidian/80 font-bold" : "text-zinc-400"}">
+                (${count})
+              </span>
+            </button>
+          `;
+        })
+        .join("");
+
+      // Desplazar suavemente la píldora activa al centro en móvil
+      const activePill = brandFilterBarEl.querySelector('[aria-pressed="true"]');
+      if (activePill) {
+        activePill.scrollIntoView({ behavior: "smooth", inline: "center", block: "nearest" });
+      }
+    }
+
+    /* =====================================================================
+       👟 RENDERIZADO DEL CATÁLOGO FILTRADO
+       ===================================================================== */
+    function renderCatalog() {
+      const q = state.busqueda.trim().toLowerCase();
+
+      const filtrados = PRODUCTOS.filter((p) => {
+        const matchBrand = state.marcaActiva === "Todas" || p.marca === state.marcaActiva;
+        if (!matchBrand) return false;
+        if (!q) return true;
+        return (
+          p.modelo.toLowerCase().includes(q) ||
+          p.detalle.toLowerCase().includes(q) ||
+          p.marca.toLowerCase().includes(q)
+        );
+      });
+
+      catalogHeadingEl.textContent =
+        state.marcaActiva === "Todas"
+          ? "Todos los modelos"
+          : `Zapatos ${state.marcaActiva}`;
+
+      const countLabel = `${filtrados.length} ${filtrados.length === 1 ? "modelo" : "modelos"}`;
+      catalogCountEl.textContent = countLabel;
+      catalogCountDesktopEl.textContent = countLabel;
+
+      if (filtrados.length === 0) {
+        catalogGridEl.innerHTML = "";
+        emptyStateEl.classList.remove("hidden");
+        return;
+      }
+
+      emptyStateEl.classList.add("hidden");
+
+      catalogGridEl.innerHTML = filtrados
+        .map((producto, index) => {
+          const tallaSeleccionada = state.tallasSeleccionadasPorProducto[producto.id] || null;
+          const tienePrecio = hasPrice(producto);
+          const tieneTallasStock = Array.isArray(producto.tallas) && producto.tallas.length > 0;
+          const tallasMostrar = tieneTallasStock ? producto.tallas : TALLAS_CONSULTA_DEFECTO;
+
+          return `
+            <article
+              data-product-id="${escapeHTML(producto.id)}"
+              class="animate-fade-up bg-charcoal rounded-2xl border border-white/10 shadow-card overflow-hidden flex flex-col justify-between transition hover:border-neon/40"
+              style="animation-delay: ${Math.min(index * 25, 180)}ms"
+            >
+              <div>
+                <!-- Fotografía -->
+                <div class="relative aspect-[4/3] bg-obsidian overflow-hidden group">
+                  <img
+                    src="${escapeHTML(producto.imagen)}"
+                    alt="${escapeHTML(producto.marca)} ${escapeHTML(producto.modelo)}"
+                    loading="${index < 3 ? "eager" : "lazy"}"
+                    onerror="this.onerror=null;this.src='${FALLBACK_SHOE_SVG}';"
+                    class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-300"
+                  />
+                  <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-obsidian/85 backdrop-blur-xs border border-white/10 text-offwhite text-[10px] font-bold uppercase tracking-wider">
+                    ${escapeHTML(producto.marca)}
+                  </span>
+                </div>
+
+                <!-- Detalles -->
+                <div class="p-4 pb-3">
+                  <h3 class="font-display font-bold text-base sm:text-lg text-offwhite leading-snug truncate">
+                    ${escapeHTML(producto.modelo)}
+                  </h3>
+                  <p class="text-xs text-zinc-400 mt-0.5 truncate">
+                    ${escapeHTML(producto.detalle)}
+                  </p>
+
+                  <!-- Precio bimoneda o pendiente -->
+                  <div class="mt-3 pt-3 border-t border-white/10 flex items-center justify-between gap-2">
+                    ${
+                      tienePrecio
+                        ? `
+                          <div class="flex items-baseline gap-1">
+                            <span class="font-display text-2xl font-bold text-neon tracking-tight">
+                              $${formatUSD(producto.precioUSD)}
+                            </span>
+                            <span class="text-[11px] font-semibold text-zinc-400">USD</span>
+                          </div>
+                          <span class="text-xs sm:text-sm font-semibold text-offwhite bg-obsidian px-2.5 py-1 rounded-lg border border-white/10">
+                            Bs. ${formatBS(producto.precioUSD)}
+                          </span>
+                        `
+                        : `
+                          <span class="text-xs font-semibold text-zinc-300">
+                            Precio en $ / Bs.
+                          </span>
+                          <span class="text-[11px] font-bold text-neon bg-forest/30 border border-neon/30 px-2.5 py-1 rounded-lg">
+                            Por confirmar
+                          </span>
+                        `
+                    }
+                  </div>
+
+                  <!-- Tallas -->
+                  <div class="mt-3.5">
+                    <div class="flex items-center justify-between mb-1.5">
+                      <span class="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
+                        ${tieneTallasStock ? "Tallas disponibles" : "Talla que buscas"}
+                      </span>
+                      <span class="text-[11px] font-semibold ${tallaSeleccionada ? "text-neon" : "text-zinc-500"}">
+                        ${tallaSeleccionada ? `Elegida: ${escapeHTML(tallaSeleccionada)}` : "Opcional aquí"}
+                      </span>
+                    </div>
+                    <div class="flex flex-wrap gap-1.5" role="group" aria-label="Tallas para ${escapeHTML(producto.modelo)}">
+                      ${tallasMostrar
+                        .map((talla) => {
+                          const selected = tallaSeleccionada === talla;
+                          return `
+                            <button
+                              type="button"
+                              data-action="select-size"
+                              data-product-id="${escapeHTML(producto.id)}"
+                              data-size="${escapeHTML(talla)}"
+                              aria-pressed="${selected}"
+                              class="min-w-[40px] h-9 px-2 rounded-xl text-xs font-bold border transition-all cursor-pointer active:scale-95 ${
+                                selected
+                                  ? "bg-neon text-obsidian border-neon shadow-glow"
+                                  : "bg-obsidian text-zinc-200 border-white/10 hover:border-neon/60"
+                              }"
+                            >
+                              ${escapeHTML(talla)}
+                            </button>
+                          `;
+                        })
+                        .join("")}
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Botón principal -->
+              <div class="px-4 pb-4 pt-1">
+                <button
+                  type="button"
+                  data-action="open-modal"
+                  data-product-id="${escapeHTML(producto.id)}"
+                  class="w-full py-3 px-4 rounded-xl bg-neon hover:brightness-105 active:scale-[0.99] text-obsidian font-display font-bold text-sm flex items-center justify-center gap-2 transition cursor-pointer shadow-sm"
+                >
+                  <span>Solicitar disponibilidad</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </button>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    /* =====================================================================
+       📲 LÓGICA DEL MODAL DE WHATSAPP
+       ===================================================================== */
+    function renderModalSizes() {
+      const producto = state.productoEnModal;
+      if (!producto) return;
+
+      const tieneTallasStock = Array.isArray(producto.tallas) && producto.tallas.length > 0;
+      const tallasMostrar = tieneTallasStock ? producto.tallas : TALLAS_CONSULTA_DEFECTO;
+
+      modalSizeLabel.innerHTML = tieneTallasStock
+        ? 'Talla seleccionada <span class="text-neon">*</span>'
+        : '¿Qué talla buscas? <span class="text-neon">*</span>';
+
+      modalSizeBadge.textContent = state.tallaEnModal
+        ? `Talla ${state.tallaEnModal}`
+        : "Sin seleccionar";
+
+      modalSizeOptions.innerHTML = tallasMostrar
+        .map((talla) => {
+          const selected = state.tallaEnModal === talla;
+          return `
+            <button
+              type="button"
+              data-modal-size="${escapeHTML(talla)}"
+              aria-pressed="${selected}"
+              class="min-w-[42px] h-10 px-2.5 rounded-xl text-xs font-bold border transition-all cursor-pointer active:scale-95 ${
+                selected
+                  ? "bg-neon text-obsidian border-neon shadow-glow"
+                  : "bg-obsidian text-zinc-200 border-white/15 hover:border-neon/60"
+              }"
+            >
+              ${escapeHTML(talla)}
+            </button>
+          `;
+        })
+        .join("");
+    }
+
+    function openRequestModal(productId) {
+      const producto = PRODUCTOS.find((p) => p.id === productId);
+      if (!producto) return;
+
+      state.productoEnModal = producto;
+      state.tallaEnModal = state.tallasSeleccionadasPorProducto[productId] || null;
+
+      modalShoeImg.src = producto.imagen;
+      modalShoeImg.alt = `${producto.marca} ${producto.modelo}`;
+      modalShoeImg.onerror = () => {
+        modalShoeImg.onerror = null;
+        modalShoeImg.src = FALLBACK_SHOE_SVG;
+      };
+      modalShoeBrand.textContent = producto.marca;
+      modalShoeName.textContent = producto.modelo;
+      modalShoeDetail.textContent = producto.detalle;
+
+      if (hasPrice(producto)) {
+        modalShoeUsd.textContent = `$${formatUSD(producto.precioUSD)}`;
+        modalShoeBs.textContent = `Bs. ${formatBS(producto.precioUSD)}`;
+      } else {
+        modalShoeUsd.textContent = "Precio por confirmar";
+        modalShoeBs.textContent = "";
+      }
+
+      clearFormErrors();
+      waFallbackBox.classList.add("hidden");
+      renderModalSizes();
+
+      modalEl.classList.remove("hidden");
+      modalEl.classList.add("flex");
+      document.body.style.overflow = "hidden";
+
+      if (state.tallaEnModal && window.innerWidth >= 640) {
+        setTimeout(() => inputNombre.focus(), 80);
+      }
+    }
+
+    function closeRequestModal() {
+      modalEl.classList.add("hidden");
+      modalEl.classList.remove("flex");
+      document.body.style.overflow = "";
+      state.productoEnModal = null;
+    }
+
+    function clearFormErrors() {
+      modalSizeError.classList.add("hidden");
+      [
+        [inputNombre, errorNombre],
+        [inputApellido, errorApellido],
+        [inputTelefono, errorTelefono],
+      ].forEach(([input, err]) => {
+        err.classList.add("hidden");
+        input.classList.remove("border-rose-500", "focus:ring-rose-500");
+      });
+    }
+
+    function setFieldError(input, errorEl, show) {
+      if (show) {
+        errorEl.classList.remove("hidden");
+        input.classList.add("border-rose-500", "focus:ring-rose-500");
+      } else {
+        errorEl.classList.add("hidden");
+        input.classList.remove("border-rose-500", "focus:ring-rose-500");
+      }
+    }
+
+    /* =====================================================================
+       🎯 EVENTOS
+       ===================================================================== */
+    // Primera pantalla: clic en logo de marca
+    brandLandingGrid.addEventListener("click", (e) => {
+      const card = e.target.closest("[data-select-brand]");
+      if (!card) return;
+      openBrandCatalog(card.dataset.selectBrand);
+    });
+
+    viewAllFromHomeBtn.addEventListener("click", () => openBrandCatalog("Todas"));
+    headerHomeBtn.addEventListener("click", showBrandsView);
+    backToBrandsBtn.addEventListener("click", showBrandsView);
+
+    // Barra sticky en vista catálogo
+    brandFilterBarEl.addEventListener("click", (e) => {
+      const btn = e.target.closest(".brand-pill");
+      if (!btn) return;
+      const selected = btn.dataset.brand;
+      if (selected === state.marcaActiva) return;
+
+      state.marcaActiva = selected;
+      renderBrandFilterBar();
+      renderCatalog();
+    });
+
+    catalogSearchEl.addEventListener("input", (e) => {
+      state.busqueda = e.target.value;
+      renderCatalog();
+    });
+
+    resetFilterBtn.addEventListener("click", () => {
+      state.busqueda = "";
+      catalogSearchEl.value = "";
+      renderCatalog();
+    });
+
+    // Tarjetas de productos
+    catalogGridEl.addEventListener("click", (e) => {
+      const sizeBtn = e.target.closest('[data-action="select-size"]');
+      if (sizeBtn) {
+        const { productId, size } = sizeBtn.dataset;
+        const current = state.tallasSeleccionadasPorProducto[productId];
+        state.tallasSeleccionadasPorProducto[productId] = current === size ? null : size;
+        renderCatalog();
+        return;
+      }
+
+      const modalBtn = e.target.closest('[data-action="open-modal"]');
+      if (modalBtn) {
+        openRequestModal(modalBtn.dataset.productId);
+      }
+    });
+
+    // Tallas dentro del modal
+    modalSizeOptions.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-modal-size]");
+      if (!btn || !state.productoEnModal) return;
+
+      const size = btn.dataset.modalSize;
+      state.tallaEnModal = size;
+      state.tallasSeleccionadasPorProducto[state.productoEnModal.id] = size;
+
+      modalSizeError.classList.add("hidden");
+      renderModalSizes();
+      renderCatalog();
+    });
+
+    // Cerrar modal
+    closeModalBtn.addEventListener("click", closeRequestModal);
+    modalBackdropEl.addEventListener("click", closeRequestModal);
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !modalEl.classList.contains("hidden")) {
+        closeRequestModal();
+      }
+    });
+
+    [
+      [inputNombre, errorNombre],
+      [inputApellido, errorApellido],
+      [inputTelefono, errorTelefono],
+    ].forEach(([input, err]) => {
+      input.addEventListener("input", () => setFieldError(input, err, false));
+    });
+
+    // Envío a WhatsApp con formato exacto
+    whatsappForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      if (!state.productoEnModal) return;
+
+      const nombre = inputNombre.value.trim();
+      const apellido = inputApellido.value.trim();
+      const telefono = inputTelefono.value.trim();
+      const digitosTelefono = telefono.replace(/\D/g, "");
+
+      let hasError = false;
+
+      if (!state.tallaEnModal) {
+        modalSizeError.classList.remove("hidden");
+        hasError = true;
+      } else {
+        modalSizeError.classList.add("hidden");
+      }
+
+      if (nombre.length < 2) {
+        setFieldError(inputNombre, errorNombre, true);
+        hasError = true;
+      }
+      if (apellido.length < 2) {
+        setFieldError(inputApellido, errorApellido, true);
+        hasError = true;
+      }
+      if (digitosTelefono.length < 7) {
+        setFieldError(inputTelefono, errorTelefono, true);
+        hasError = true;
+      }
+
+      if (hasError) return;
+
+      const producto = state.productoEnModal;
+      const lineaPrecio = hasPrice(producto)
+        ? `💵 Precio: $${formatUSD(producto.precioUSD)} / Bs. ${formatBS(producto.precioUSD)}`
+        : "💵 Precio: Por confirmar";
+
+      const mensaje = [
+        "Hola, quiero verificar disponibilidad:",
+        `👟 Modelo: ${producto.modelo} (${producto.marca})`,
+        `📏 Talla: ${state.tallaEnModal}`,
+        lineaPrecio,
+        `👤 Cliente: ${nombre} ${apellido}`,
+        `📱 Teléfono: ${telefono}`,
+      ].join("\n");
+
+      const whatsappURL = `https://wa.me/${WHATSAPP_NUMERO}?text=${encodeURIComponent(mensaje)}`;
+
+      waFallbackLink.href = whatsappURL;
+      waFallbackBox.classList.remove("hidden");
+
+      window.open(whatsappURL, "_blank", "noopener,noreferrer");
+    });
+
+    /* =====================================================================
+       🚀 INICIALIZACIÓN (ARRANCA EN LA VISTA DE LOGOS DE MARCAS)
+       ===================================================================== */
+    function init() {
+      headerTasaEl.textContent = `Bs. ${TASA_CAMBIO_BS.toLocaleString("es-VE", {
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
+      })}`;
+      headerFechaEl.textContent = `Act. ${FECHA_ACTUALIZACION}`;
+
+      renderBrandLandingGrid();
+    }
+
+    init();
+  </script>
+</body>
+</html>

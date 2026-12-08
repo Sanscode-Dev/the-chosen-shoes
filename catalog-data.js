@@ -1,0 +1,1050 @@
+// =====================================================================
+// 📦 DATOS DEL CATÁLOGO — the chosen shoes
+// Generado automáticamente tras clasificar las 104 imágenes únicas por marca.
+// Para actualizar un zapato cuando tengas precios y tallas:
+//   precioUSD: 110,
+//   tallas: ["38", "39", "40", "41", "42"],
+// =====================================================================
+
+window.CATALOG_PRODUCTS = [
+  {
+    "id": "jordan-01",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low",
+    "detalle": "Blanco / Crema / Gris Gamuza / Azul Claro",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-01.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.08.19 AM (1).jpeg"
+  },
+  {
+    "id": "jordan-02",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low",
+    "detalle": "Blanco / Multicolor Pastel",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-02.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.50 AM.jpeg"
+  },
+  {
+    "id": "jordan-03",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low",
+    "detalle": "Rosa / Marrón / Lila",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-03.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.51 AM (1).jpeg"
+  },
+  {
+    "id": "jordan-04",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low",
+    "detalle": "Azul / Blanco / Naranja",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-04.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.51 AM (2).jpeg"
+  },
+  {
+    "id": "jordan-05",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low",
+    "detalle": "Negro Charol / Blanco",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-05.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.51 AM (3).jpeg"
+  },
+  {
+    "id": "jordan-06",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low",
+    "detalle": "Negro / Azul / Turquesa",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-06.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.52 AM (6).jpeg"
+  },
+  {
+    "id": "jordan-07",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low",
+    "detalle": "Crema / Gris Gamuza / Azul Claro",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-07.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 12.18.54 PM.jpeg"
+  },
+  {
+    "id": "jordan-08",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low",
+    "detalle": "Blanco / Pastel Multicolor (Costuras Arcoíris)",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-08.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 11.14.05 AM (2).jpeg"
+  },
+  {
+    "id": "jordan-09",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low",
+    "detalle": "Blanco / Azul / Naranja",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-09.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 11.14.05 AM (3).jpeg"
+  },
+  {
+    "id": "jordan-10",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low",
+    "detalle": "Negro Charol / Blanco",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-10.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 11.14.05 AM.jpeg"
+  },
+  {
+    "id": "jordan-11",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low",
+    "detalle": "Azul / Amarillo / Corte Bajo",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-11.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.48 PM (1).jpeg"
+  },
+  {
+    "id": "jordan-12",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low",
+    "detalle": "Blanco / Multicolor Pastel / Corte Bajo",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-12.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.52 PM (2).jpeg"
+  },
+  {
+    "id": "jordan-13",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low",
+    "detalle": "Negro Charol / Blanco",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-13.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-07 at 11.55.33 AM (1).jpeg"
+  },
+  {
+    "id": "jordan-14",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low",
+    "detalle": "Blanco / Azul / Naranja",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-14.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-07 at 11.55.33 AM.jpeg"
+  },
+  {
+    "id": "jordan-15",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low",
+    "detalle": "Azul / Turquesa / Negro / Parches",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-15.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-07 at 12.35.44 PM.jpeg"
+  },
+  {
+    "id": "jordan-16",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low OG",
+    "detalle": "Amarillo / Azul / Blanco",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-16.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.51 AM (5).jpeg"
+  },
+  {
+    "id": "jordan-17",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Mid",
+    "detalle": "Azul / Blanco / Naranja",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-17.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.51 AM (4).jpeg"
+  },
+  {
+    "id": "jordan-18",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Mid",
+    "detalle": "Azul / Blanco / Naranja / Bota",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-18.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.49 PM.jpeg"
+  },
+  {
+    "id": "jordan-19",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Mid",
+    "detalle": "Azul / Turquesa / Negro / Parches",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-19.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-07 at 12.35.43 PM.jpeg"
+  },
+  {
+    "id": "jordan-20",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Retro High",
+    "detalle": "Negro / Azul / Turquesa",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-20.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.52 AM (4).jpeg"
+  },
+  {
+    "id": "jordan-21",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Retro High OG",
+    "detalle": "Azul / Amarillo / Bota Alta",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-21.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 9.58.31 AM (4).jpeg"
+  },
+  {
+    "id": "jordan-22",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Retro High OG",
+    "detalle": "Azul / Turquesa / Negro / Bota Alta",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-22.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 9.58.32 AM.jpeg"
+  },
+  {
+    "id": "jordan-23",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 11 Retro Bred",
+    "detalle": "Negro / Rojo / Blanco Charol",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-23.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.01.35 AM.jpeg"
+  },
+  {
+    "id": "jordan-24",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 11 Retro Space Jam",
+    "detalle": "Negro / Blanco / Suela Azul Hielo",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-24.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.01.36 AM.jpeg"
+  },
+  {
+    "id": "jordan-25",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 4 Retro Black Cat",
+    "detalle": "Negro Completo / Gamuza",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-25.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.08.18 AM (3).jpeg"
+  },
+  {
+    "id": "jordan-26",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 40",
+    "detalle": "Negro / Gris / Rojo Infrared",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-26.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.08.19 AM.jpeg"
+  },
+  {
+    "id": "jordan-27",
+    "marca": "Jordan",
+    "modelo": "Basketball Low",
+    "detalle": "Negro Charol / Blanco / Suela Translúcida",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-27.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 1.56.30 PM.jpeg"
+  },
+  {
+    "id": "jordan-28",
+    "marca": "Jordan",
+    "modelo": "Basketball Sneaker",
+    "detalle": "Blanco / Negro Charol / Suela Translúcida",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-28.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 1.56.30 PM (1).jpeg"
+  },
+  {
+    "id": "jordan-29",
+    "marca": "Jordan",
+    "modelo": "Max Aura Low",
+    "detalle": "Blanco / Negro Charol",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/jordan-29.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.53 PM.jpeg"
+  },
+  {
+    "id": "adidas-01",
+    "marca": "Adidas",
+    "modelo": "Adizero Evo SL",
+    "detalle": "Blanco / Negro (Running)",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-01.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 9.58.31 AM (1).jpeg"
+  },
+  {
+    "id": "adidas-02",
+    "marca": "Adidas",
+    "modelo": "Adizero Evo SL",
+    "detalle": "Crema / Blanco / Plateado (Running)",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-02.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 9.58.31 AM (2).jpeg"
+  },
+  {
+    "id": "adidas-03",
+    "marca": "Adidas",
+    "modelo": "Adizero Evo SL",
+    "detalle": "Negro / Gris Metálico / Running",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-03.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 9.58.31 AM (3).jpeg"
+  },
+  {
+    "id": "adidas-04",
+    "marca": "Adidas",
+    "modelo": "Adizero Evo SL",
+    "detalle": "Negro / Blanco / Running",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-04.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 9.58.31 AM.jpeg"
+  },
+  {
+    "id": "adidas-05",
+    "marca": "Adidas",
+    "modelo": "Hyperboost Edge",
+    "detalle": "Blanco / Negro Running",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-05.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.08.19 AM (3).jpeg"
+  },
+  {
+    "id": "adidas-06",
+    "marca": "Adidas",
+    "modelo": "Samba Jane",
+    "detalle": "Blanco / Celeste / Suela Caramelo",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-06.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.58 PM (1).jpeg"
+  },
+  {
+    "id": "adidas-07",
+    "marca": "Adidas",
+    "modelo": "Samba Jane",
+    "detalle": "Vino / Crema / Suela Oscura",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-07.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.58 PM (2).jpeg"
+  },
+  {
+    "id": "adidas-08",
+    "marca": "Adidas",
+    "modelo": "Samba Jane",
+    "detalle": "Rojo / Blanco / Suela Caramelo",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-08.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.58 PM (3).jpeg"
+  },
+  {
+    "id": "adidas-09",
+    "marca": "Adidas",
+    "modelo": "Samba Jane",
+    "detalle": "Blanco / Plateado / Suela Caramelo",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-09.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.59 PM (1).jpeg"
+  },
+  {
+    "id": "adidas-10",
+    "marca": "Adidas",
+    "modelo": "Samba Jane",
+    "detalle": "Crema / Durazno / Suela Café",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-10.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.59 PM (2).jpeg"
+  },
+  {
+    "id": "adidas-11",
+    "marca": "Adidas",
+    "modelo": "Samba Jane",
+    "detalle": "Crema / Negro / Suela Gum",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-11.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.59 PM.jpeg"
+  },
+  {
+    "id": "adidas-12",
+    "marca": "Adidas",
+    "modelo": "Samba Jane",
+    "detalle": "Blanco / Negro / Suela Gum",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-12.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.24.00 PM.jpeg"
+  },
+  {
+    "id": "adidas-13",
+    "marca": "Adidas",
+    "modelo": "Samba Mule",
+    "detalle": "Crema / Tejido Calado",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-13.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.57 PM (2).jpeg"
+  },
+  {
+    "id": "adidas-14",
+    "marca": "Adidas",
+    "modelo": "Samba Mule",
+    "detalle": "Crema / Rosa / Suela Caramelo",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-14.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.58 PM.jpeg"
+  },
+  {
+    "id": "adidas-15",
+    "marca": "Adidas",
+    "modelo": "SL 72",
+    "detalle": "Gris Claro / Negro / Blanco",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-15.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.55 PM.jpeg"
+  },
+  {
+    "id": "adidas-16",
+    "marca": "Adidas",
+    "modelo": "Superstar Adicolor",
+    "detalle": "Blanco / Logo Adicolor Multicolor",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-16.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.48 AM (3).jpeg"
+  },
+  {
+    "id": "adidas-17",
+    "marca": "Adidas",
+    "modelo": "Superstar Neighborhood",
+    "detalle": "Blanco / Gris Gamuza / Negro",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-17.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.08.19 AM (2).jpeg"
+  },
+  {
+    "id": "adidas-18",
+    "marca": "Adidas",
+    "modelo": "Superstar x NEIGHBORHOOD",
+    "detalle": "Gris / Blanco Shell Toe",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-18.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.08.19 AM (4).jpeg"
+  },
+  {
+    "id": "adidas-19",
+    "marca": "Adidas",
+    "modelo": "Superstar x Neighborhood",
+    "detalle": "Blanco / Gris Gamuza",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-19.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.55 PM (1).jpeg"
+  },
+  {
+    "id": "adidas-20",
+    "marca": "Adidas",
+    "modelo": "Terrex Freehiker SL",
+    "detalle": "Crema / Blanco / Naranja Trail Outdoor",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-20.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.48 AM.jpeg"
+  },
+  {
+    "id": "adidas-21",
+    "marca": "Adidas",
+    "modelo": "Terrex Freehiker SL GORE-TEX",
+    "detalle": "Negro / Trail Outdoor",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-21.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.48 AM (1).jpeg"
+  },
+  {
+    "id": "adidas-22",
+    "marca": "Adidas",
+    "modelo": "Terrex Freehiker SL GORE-TEX",
+    "detalle": "Negro / Blanco Trail Outdoor",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-22.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.48 AM (2).jpeg"
+  },
+  {
+    "id": "adidas-23",
+    "marca": "Adidas",
+    "modelo": "Terrex Gore-Tex",
+    "detalle": "Gris / Blanco / Trail Gore-Tex",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-23.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.50 AM (1).jpeg"
+  },
+  {
+    "id": "adidas-24",
+    "marca": "Adidas",
+    "modelo": "Terrex Gore-Tex",
+    "detalle": "Negro / Blanco / Trail Running",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/adidas-24.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.48 PM.jpeg"
+  },
+  {
+    "id": "nike-01",
+    "marca": "Nike",
+    "modelo": "A'One",
+    "detalle": "Naranja / Amarillo / Suela Amarilla",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-01.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 1.56.29 PM (2).jpeg"
+  },
+  {
+    "id": "nike-02",
+    "marca": "Nike",
+    "modelo": "A'One",
+    "detalle": "Vino / Naranja Coral / Crema (Básquetbol)",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-02.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 1.56.30 PM (3).jpeg"
+  },
+  {
+    "id": "nike-03",
+    "marca": "Nike",
+    "modelo": "A'One",
+    "detalle": "Blanco / Azul / Rosa Neón (Básquetbol)",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-03.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 1.56.30 PM (4).jpeg"
+  },
+  {
+    "id": "nike-04",
+    "marca": "Nike",
+    "modelo": "A'One",
+    "detalle": "Naranja / Amarillo / Blanco / Baloncesto",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-04.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.52 PM.jpeg"
+  },
+  {
+    "id": "nike-05",
+    "marca": "Nike",
+    "modelo": "Air Force 1 '07",
+    "detalle": "Blanco Clásico",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-05.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.08.17 AM.jpeg"
+  },
+  {
+    "id": "nike-06",
+    "marca": "Nike",
+    "modelo": "Air Force 1 Low NOCTA",
+    "detalle": "Blanco / Cuero Texturizado",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-06.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 12.06.47 PM.jpeg"
+  },
+  {
+    "id": "nike-07",
+    "marca": "Nike",
+    "modelo": "Air Force 1 Low NOCTA Certified Lover Boy",
+    "detalle": "Blanco / Cuero Texturizado",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-07.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.01.46 AM.jpeg"
+  },
+  {
+    "id": "nike-08",
+    "marca": "Nike",
+    "modelo": "Air Max",
+    "detalle": "Negro / Gris / Crema",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-08.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.53 AM (3).jpeg"
+  },
+  {
+    "id": "nike-09",
+    "marca": "Nike",
+    "modelo": "Air Max",
+    "detalle": "Azul / Negro / Blanco / Suela Crema Salpicada",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-09.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 1.56.29 PM (1).jpeg"
+  },
+  {
+    "id": "nike-10",
+    "marca": "Nike",
+    "modelo": "Air Max",
+    "detalle": "Azul / Negro / Blanco / Urbano",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-10.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.52 PM (1).jpeg"
+  },
+  {
+    "id": "nike-11",
+    "marca": "Nike",
+    "modelo": "Air Max",
+    "detalle": "Azul / Negro / Blanco / Suela Salpicada",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-11.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-07 at 12.35.44 PM (3).jpeg"
+  },
+  {
+    "id": "nike-12",
+    "marca": "Nike",
+    "modelo": "Air Max 1 (Nike Mind)",
+    "detalle": "Crema / Beige / Suela Naranja",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-12.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-07 at 12.35.44 PM (2).jpeg"
+  },
+  {
+    "id": "nike-13",
+    "marca": "Nike",
+    "modelo": "Air Max AP",
+    "detalle": "Negro / Blanco (Running Deportivo)",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-13.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 1.56.30 PM (2).jpeg"
+  },
+  {
+    "id": "nike-14",
+    "marca": "Nike",
+    "modelo": "Air Max Dn",
+    "detalle": "Negro / Gris / Cápsulas Rojas",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-14.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.53 AM (5).jpeg"
+  },
+  {
+    "id": "nike-15",
+    "marca": "Nike",
+    "modelo": "Dunk Low SE",
+    "detalle": "Blanco / Verde Jade / Celeste",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-15.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.53 PM (2).jpeg"
+  },
+  {
+    "id": "nike-16",
+    "marca": "Nike",
+    "modelo": "Nike Mind",
+    "detalle": "Gris Claro / Suela Naranja",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-16.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.54 PM.jpeg"
+  },
+  {
+    "id": "nike-17",
+    "marca": "Nike",
+    "modelo": "SB Dunk Low",
+    "detalle": "Azul Celeste / Suela Gum",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-17.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.51 AM.jpeg"
+  },
+  {
+    "id": "nike-18",
+    "marca": "Nike",
+    "modelo": "SB Dunk Low",
+    "detalle": "Azul Celeste / Blanco / Suela Gum",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-18.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 11.14.05 AM (1).jpeg"
+  },
+  {
+    "id": "nike-19",
+    "marca": "Nike",
+    "modelo": "SB Dunk Low",
+    "detalle": "Blanco / Negro / Suela Gum",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-19.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-07 at 11.02.26 AM (2).jpeg"
+  },
+  {
+    "id": "nike-20",
+    "marca": "Nike",
+    "modelo": "SB Dunk Low Pro",
+    "detalle": "Blanco / Negro / Suela Goma",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-20.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.08.18 AM.jpeg"
+  },
+  {
+    "id": "nike-21",
+    "marca": "Nike",
+    "modelo": "SB Dunk Low Pro",
+    "detalle": "Negro / Swoosh Blanco / Suela Gum",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-21.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.52 AM (3).jpeg"
+  },
+  {
+    "id": "nike-22",
+    "marca": "Nike",
+    "modelo": "Training Sneaker",
+    "detalle": "Negro / Suela Blanca",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/nike-22.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.53 AM (2).jpeg"
+  },
+  {
+    "id": "on-running-01",
+    "marca": "On Running",
+    "modelo": "Cloud 5",
+    "detalle": "Gris Claro / Malla Running",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/on-running-01.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 10.00.00 AM (1).jpeg"
+  },
+  {
+    "id": "on-running-02",
+    "marca": "On Running",
+    "modelo": "Cloudswift",
+    "detalle": "Verde Oscuro / Negro / Suela Blanca",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/on-running-02.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 10.00.00 AM.jpeg"
+  },
+  {
+    "id": "on-running-03",
+    "marca": "On Running",
+    "modelo": "Cloudtilt x Loewe",
+    "detalle": "Negro Monocromático / Tejido",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/on-running-03.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.54 PM (2).jpeg"
+  },
+  {
+    "id": "on-running-04",
+    "marca": "On Running",
+    "modelo": "Cloudtilt x Loewe",
+    "detalle": "Negro / Running Urbano",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/on-running-04.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-07 at 10.13.10 AM.jpeg"
+  },
+  {
+    "id": "on-running-05",
+    "marca": "On Running",
+    "modelo": "Cloudventure (Loewe)",
+    "detalle": "Blanco / Crema / Logo Loewe Gris",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/on-running-05.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-03 at 1.56.29 PM.jpeg"
+  },
+  {
+    "id": "on-running-06",
+    "marca": "On Running",
+    "modelo": "Cloudventure x Loewe",
+    "detalle": "Negro / Gris / Suela Crema",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/on-running-06.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.53 PM (1).jpeg"
+  },
+  {
+    "id": "on-running-07",
+    "marca": "On Running",
+    "modelo": "Cloudventure x Loewe",
+    "detalle": "Negro / Gris / Crema / Trail",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/on-running-07.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-07 at 11.02.27 AM (1).jpeg"
+  },
+  {
+    "id": "crocs-01",
+    "marca": "Crocs",
+    "modelo": "BAPE x Classic Clog",
+    "detalle": "Rosa / Rojo Camuflaje",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/crocs-01.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.56 PM.jpeg"
+  },
+  {
+    "id": "crocs-02",
+    "marca": "Crocs",
+    "modelo": "Classic Clog Spider-Man",
+    "detalle": "Rojo / Negro Telaraña",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/crocs-02.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.56 PM (2).jpeg"
+  },
+  {
+    "id": "crocs-03",
+    "marca": "Crocs",
+    "modelo": "Classic Clog x BAPE",
+    "detalle": "Morado / Rosa Camuflaje",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/crocs-03.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.56 PM (1).jpeg"
+  },
+  {
+    "id": "crocs-04",
+    "marca": "Crocs",
+    "modelo": "Marvel Spider-Man Classic Clog",
+    "detalle": "Gris Claro / Negro Telaraña",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/crocs-04.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.57 PM (1).jpeg"
+  },
+  {
+    "id": "crocs-05",
+    "marca": "Crocs",
+    "modelo": "Marvel Spider-Man Classic Clog",
+    "detalle": "Negro / Blanco Telaraña",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/crocs-05.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.57 PM.jpeg"
+  },
+  {
+    "id": "new-balance-01",
+    "marca": "New Balance",
+    "modelo": "DynaSoft Nitrel v5",
+    "detalle": "Negro / Gris / Suela Crema y Rosa Trail",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/new-balance-01.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.53 AM.jpeg"
+  },
+  {
+    "id": "new-balance-02",
+    "marca": "New Balance",
+    "modelo": "DynaSoft Nitrel v5",
+    "detalle": "Negro / Gris / Crema / Rosa",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/new-balance-02.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-07 at 11.02.26 AM.jpeg"
+  },
+  {
+    "id": "new-balance-03",
+    "marca": "New Balance",
+    "modelo": "DynaSoft Nitrel v5",
+    "detalle": "Gris Claro / Celeste / Rosa",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/new-balance-03.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-07 at 11.02.27 AM.jpeg"
+  },
+  {
+    "id": "new-balance-04",
+    "marca": "New Balance",
+    "modelo": "Trail Running Sneaker",
+    "detalle": "Gris Claro / Azul / Rosa",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/new-balance-04.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.53 AM (1).jpeg"
+  },
+  {
+    "id": "asics-01",
+    "marca": "ASICS",
+    "modelo": "GEL-NYC",
+    "detalle": "Azul Celeste / Blanco / Gris",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/asics-01.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.52 AM (1).jpeg"
+  },
+  {
+    "id": "asics-02",
+    "marca": "ASICS",
+    "modelo": "Gel-NYC",
+    "detalle": "Crema / Gris / Rosa Pastel",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/asics-02.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.52 AM.jpeg"
+  },
+  {
+    "id": "onitsuka-tiger-01",
+    "marca": "Onitsuka Tiger",
+    "modelo": "Mexico 66",
+    "detalle": "Amarillo / Negro",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/onitsuka-tiger-01.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.08.18 AM (1).jpeg"
+  },
+  {
+    "id": "onitsuka-tiger-02",
+    "marca": "Onitsuka Tiger",
+    "modelo": "Mexico 66",
+    "detalle": "Crema / Negro",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/onitsuka-tiger-02.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.08.18 AM (2).jpeg"
+  },
+  {
+    "id": "timberland-01",
+    "marca": "Timberland",
+    "modelo": "Outdoor Mid Sneaker",
+    "detalle": "Negro / Gris / Outdoor",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/timberland-01.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.52 AM (2).jpeg"
+  },
+  {
+    "id": "timberland-02",
+    "marca": "Timberland",
+    "modelo": "Trail Trekker Mid",
+    "detalle": "Negro / Suela Todo Terreno",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/timberland-02.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.52 AM (5).jpeg"
+  },
+  {
+    "id": "fessura-01",
+    "marca": "Fessura",
+    "modelo": "Elastic Band Slip-On",
+    "detalle": "Negro / Bandas Elásticas Intercambiables (Rojo y Blanco)",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/fessura-01.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.53 AM (4).jpeg"
+  },
+  {
+    "id": "fessura-02",
+    "marca": "Fessura",
+    "modelo": "Original Elastic Band",
+    "detalle": "Negro / Bandas Elásticas Intercambiables",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/fessura-02.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.54 PM (1).jpeg"
+  },
+  {
+    "id": "vans-01",
+    "marca": "Vans",
+    "modelo": "Knu Skool",
+    "detalle": "Negro / Blanco (con cordones extra celeste, amarillo y lila)",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/vans-01.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.47 AM (2).jpeg"
+  },
+  {
+    "id": "converse-01",
+    "marca": "Converse",
+    "modelo": "Chuck Taylor All Star Lift Platform Low",
+    "detalle": "Negro / Blanco Plataforma",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/converse-01.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.47 AM.jpeg"
+  },
+  {
+    "id": "prada-01",
+    "marca": "Prada",
+    "modelo": "Re-Nylon Low-Top Sneaker",
+    "detalle": "Negro / Suela Blanca",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/prada-01.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-07 at 11.02.26 AM (1).jpeg"
+  },
+  {
+    "id": "otras-marcas-01",
+    "marca": "Otras Marcas",
+    "modelo": "Polo Club Casual Low",
+    "detalle": "Azul Marino / Suela Blanca con Franja Roja y Azul",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/otras-marcas-01.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 12.34.33 PM.jpeg"
+  },
+  {
+    "id": "otras-marcas-02",
+    "marca": "Otras Marcas",
+    "modelo": "Low-Top Skate / Casual Sneaker",
+    "detalle": "Negro Malla Iridiscente Multicolor / Suela Blanca",
+    "precioUSD": null,
+    "tallas": [],
+    "imagen": "assets/shoes/otras-marcas-02.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.47 AM (1).jpeg"
+  }
+];
