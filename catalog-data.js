@@ -1,7 +1,7 @@
 // =====================================================================
 // 📦 DATOS DEL CATÁLOGO — the chosen shoes
 // Sincronizado con WhatsApp export (chat.txt): precioBaseUSD + tallas reales.
-// Modelos duplicados consolidados con badge "Llegaron más" y tallas combinadas.
+// Modelos duplicados (MD5 y hash visual) consolidados con badge "Llegaron más".
 // =====================================================================
 
 window.CATALOG_PRODUCTS = [
@@ -61,7 +61,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/jordan-11.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.48 PM (1).jpeg",
-    "precioBaseUSD": 30.0
+    "precioBaseUSD": 30.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "jordan-12",
@@ -145,23 +146,6 @@ window.CATALOG_PRODUCTS = [
     "badge": "Llegaron más"
   },
   {
-    "id": "jordan-16",
-    "marca": "Jordan",
-    "modelo": "Air Jordan 1 Low OG",
-    "detalle": "Amarillo / Azul / Blanco",
-    "precioUSD": null,
-    "tallas": [
-      "40",
-      "41",
-      "42",
-      "43",
-      "44"
-    ],
-    "imagen": "assets/shoes/jordan-16.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.51 AM (5).jpeg",
-    "precioBaseUSD": 25.0
-  },
-  {
     "id": "jordan-18",
     "marca": "Jordan",
     "modelo": "Air Jordan 1 Mid",
@@ -219,7 +203,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/jordan-20.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.52 AM (4).jpeg",
-    "precioBaseUSD": 25.0
+    "precioBaseUSD": 25.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "jordan-21",
@@ -242,27 +227,6 @@ window.CATALOG_PRODUCTS = [
     "imagen": "assets/shoes/jordan-21.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-03 at 9.58.31 AM (4).jpeg",
     "precioBaseUSD": 30.0
-  },
-  {
-    "id": "jordan-22",
-    "marca": "Jordan",
-    "modelo": "Air Jordan 1 Retro High OG",
-    "detalle": "Azul / Turquesa / Negro / Bota Alta",
-    "precioUSD": null,
-    "tallas": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40",
-      "41",
-      "42",
-      "43",
-      "44"
-    ],
-    "imagen": "assets/shoes/jordan-22.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-03 at 9.58.32 AM.jpeg",
-    "precioBaseUSD": 25.0
   },
   {
     "id": "jordan-23",
@@ -353,23 +317,6 @@ window.CATALOG_PRODUCTS = [
     "precioBaseUSD": 30.0
   },
   {
-    "id": "jordan-28",
-    "marca": "Jordan",
-    "modelo": "Basketball Sneaker",
-    "detalle": "Blanco / Negro Charol / Suela Translúcida",
-    "precioUSD": null,
-    "tallas": [
-      "41",
-      "42",
-      "43",
-      "44",
-      "45"
-    ],
-    "imagen": "assets/shoes/jordan-28.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-03 at 1.56.30 PM (1).jpeg",
-    "precioBaseUSD": 30.0
-  },
-  {
     "id": "jordan-29",
     "marca": "Jordan",
     "modelo": "Max Aura Low",
@@ -385,7 +332,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/jordan-29.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.53 PM.jpeg",
-    "precioBaseUSD": 25.0
+    "precioBaseUSD": 25.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "adidas-01",
@@ -724,23 +672,6 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/adidas-23.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.50 AM (1).jpeg",
-    "precioBaseUSD": 25.0
-  },
-  {
-    "id": "adidas-24",
-    "marca": "Adidas",
-    "modelo": "Terrex Gore-Tex",
-    "detalle": "Negro / Blanco / Trail Running",
-    "precioUSD": null,
-    "tallas": [
-      "40",
-      "41",
-      "42",
-      "43",
-      "44"
-    ],
-    "imagen": "assets/shoes/adidas-24.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.48 PM.jpeg",
     "precioBaseUSD": 25.0
   },
   {
@@ -1242,6 +1173,11 @@ window.CATALOG_PRODUCTS = [
     "detalle": "Gris Claro / Celeste / Rosa",
     "precioUSD": null,
     "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
       "41",
       "42",
       "43",
@@ -1249,24 +1185,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/new-balance-03.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-07 at 11.02.27 AM.jpeg",
-    "precioBaseUSD": 30.0
-  },
-  {
-    "id": "new-balance-04",
-    "marca": "New Balance",
-    "modelo": "Trail Running Sneaker",
-    "detalle": "Gris Claro / Azul / Rosa",
-    "precioUSD": null,
-    "tallas": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40"
-    ],
-    "imagen": "assets/shoes/new-balance-04.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.53 AM (1).jpeg",
-    "precioBaseUSD": 30.0
+    "precioBaseUSD": 30.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "asics-01",
