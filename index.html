@@ -911,7 +911,7 @@
                       <span class="text-[11px] font-bold uppercase tracking-wider text-zinc-400">
                         ${tieneTallasStock ? "Tallas disponibles" : "Talla que buscas"}
                       </span>
-                      <span class="text-[11px] font-semibold ${tallaSeleccionada ? "text-ember" : "text-zinc-500"}">
+                      <span data-size-label class="text-[11px] font-semibold ${tallaSeleccionada ? "text-ember" : "text-zinc-500"}">
                         ${tallaSeleccionada ? `Elegida: ${escapeHTML(tallaSeleccionada)}` : "Opcional aquí"}
                       </span>
                     </div>
@@ -961,6 +961,29 @@
           `;
         })
         .join("");
+    }
+
+    // Actualiza únicamente los botones y etiqueta de talla de una tarjeta (sin re-renderizar ni parpadear)
+    function updateCardSizeUI(productId) {
+      const card = catalogGridEl.querySelector(`article[data-product-id="${CSS.escape(productId)}"]`);
+      if (!card) return;
+
+      const tallaSeleccionada = state.tallasSeleccionadasPorProducto[productId] || null;
+      const labelEl = card.querySelector("[data-size-label]");
+      if (labelEl) {
+        labelEl.textContent = tallaSeleccionada ? `Elegida: ${tallaSeleccionada}` : "Opcional aquí";
+        labelEl.className = `text-[11px] font-semibold ${tallaSeleccionada ? "text-ember" : "text-zinc-500"}`;
+      }
+
+      card.querySelectorAll('[data-action="select-size"]').forEach((btn) => {
+        const selected = btn.dataset.size === tallaSeleccionada;
+        btn.setAttribute("aria-pressed", String(selected));
+        btn.className = `min-w-[40px] h-9 px-2 rounded-xl text-xs font-bold border transition-all cursor-pointer active:scale-95 ${
+          selected
+            ? "bg-ember text-obsidian border-ember shadow-sm"
+            : "bg-obsidian text-zinc-200 border-white/10 hover:border-ember/70"
+        }`;
+      });
     }
 
     /* =====================================================================
@@ -1141,7 +1164,7 @@
         const { productId, size } = sizeBtn.dataset;
         const current = state.tallasSeleccionadasPorProducto[productId];
         state.tallasSeleccionadasPorProducto[productId] = current === size ? null : size;
-        renderCatalog();
+        updateCardSizeUI(productId);
         return;
       }
 
@@ -1170,7 +1193,7 @@
 
       modalSizeError.classList.add("hidden");
       renderModalSizes();
-      renderCatalog();
+      updateCardSizeUI(state.productoEnModal.id);
     });
 
     // Cerrar modal
