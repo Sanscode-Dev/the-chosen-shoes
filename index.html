@@ -850,6 +850,13 @@
                   <span class="absolute top-3 left-3 px-2.5 py-1 rounded-lg bg-obsidian/85 backdrop-blur-xs border border-white/10 text-offwhite text-[10px] font-bold uppercase tracking-wider">
                     ${escapeHTML(producto.marca)}
                   </span>
+                  ${
+                    producto.badge
+                      ? `<span class="absolute top-3 right-3 px-2.5 py-1 rounded-lg bg-neon text-obsidian text-[10px] font-extrabold uppercase tracking-wide shadow-sm">
+                          ${escapeHTML(producto.badge)}
+                        </span>`
+                      : ""
+                  }
                 </div>
 
                 <!-- Detalles -->

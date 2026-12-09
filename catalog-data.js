@@ -1,8 +1,7 @@
 // =====================================================================
 // 📦 DATOS DEL CATÁLOGO — the chosen shoes
 // Sincronizado con WhatsApp export (chat.txt): precioBaseUSD + tallas reales.
-// El precio final mostrado al cliente suma automáticamente la ganancia y el flete
-// configurados en index.html (MARGEN_GANANCIA_USD + FLETE_BASE_USD).
+// Modelos duplicados consolidados con badge "Llegaron más" y tallas combinadas.
 // =====================================================================
 
 window.CATALOG_PRODUCTS = [
@@ -13,6 +12,10 @@ window.CATALOG_PRODUCTS = [
     "detalle": "Blanco / Crema / Gris Gamuza / Azul Claro",
     "precioUSD": null,
     "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
       "40",
       "41",
       "42",
@@ -22,24 +25,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/jordan-01.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.08.19 AM (1).jpeg",
-    "precioBaseUSD": 20.0
-  },
-  {
-    "id": "jordan-02",
-    "marca": "Jordan",
-    "modelo": "Air Jordan 1 Low",
-    "detalle": "Blanco / Multicolor Pastel",
-    "precioUSD": null,
-    "tallas": [
-      "40",
-      "41",
-      "42",
-      "43",
-      "44"
-    ],
-    "imagen": "assets/shoes/jordan-02.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.50 AM.jpeg",
-    "precioBaseUSD": 30.0
+    "precioBaseUSD": 20.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "jordan-03",
@@ -56,123 +43,6 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/jordan-03.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.51 AM (1).jpeg",
-    "precioBaseUSD": 25.0
-  },
-  {
-    "id": "jordan-04",
-    "marca": "Jordan",
-    "modelo": "Air Jordan 1 Low",
-    "detalle": "Azul / Blanco / Naranja",
-    "precioUSD": null,
-    "tallas": [
-      "40",
-      "41",
-      "42",
-      "43",
-      "44"
-    ],
-    "imagen": "assets/shoes/jordan-04.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.51 AM (2).jpeg",
-    "precioBaseUSD": 25.0
-  },
-  {
-    "id": "jordan-05",
-    "marca": "Jordan",
-    "modelo": "Air Jordan 1 Low",
-    "detalle": "Negro Charol / Blanco",
-    "precioUSD": null,
-    "tallas": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40"
-    ],
-    "imagen": "assets/shoes/jordan-05.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.51 AM (3).jpeg",
-    "precioBaseUSD": 25.0
-  },
-  {
-    "id": "jordan-06",
-    "marca": "Jordan",
-    "modelo": "Air Jordan 1 Low",
-    "detalle": "Negro / Azul / Turquesa",
-    "precioUSD": null,
-    "tallas": [
-      "40",
-      "41",
-      "42",
-      "43",
-      "44"
-    ],
-    "imagen": "assets/shoes/jordan-06.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.52 AM (6).jpeg",
-    "precioBaseUSD": 25.0
-  },
-  {
-    "id": "jordan-07",
-    "marca": "Jordan",
-    "modelo": "Air Jordan 1 Low",
-    "detalle": "Crema / Gris Gamuza / Azul Claro",
-    "precioUSD": null,
-    "tallas": [
-      "36",
-      "37",
-      "38",
-      "39"
-    ],
-    "imagen": "assets/shoes/jordan-07.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-02 at 12.18.54 PM.jpeg",
-    "precioBaseUSD": 35.0
-  },
-  {
-    "id": "jordan-08",
-    "marca": "Jordan",
-    "modelo": "Air Jordan 1 Low",
-    "detalle": "Blanco / Pastel Multicolor (Costuras Arcoíris)",
-    "precioUSD": null,
-    "tallas": [
-      "40",
-      "41",
-      "42",
-      "43",
-      "44"
-    ],
-    "imagen": "assets/shoes/jordan-08.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-03 at 11.14.05 AM (2).jpeg",
-    "precioBaseUSD": 25.0
-  },
-  {
-    "id": "jordan-09",
-    "marca": "Jordan",
-    "modelo": "Air Jordan 1 Low",
-    "detalle": "Blanco / Azul / Naranja",
-    "precioUSD": null,
-    "tallas": [
-      "40",
-      "41",
-      "42",
-      "43"
-    ],
-    "imagen": "assets/shoes/jordan-09.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-03 at 11.14.05 AM (3).jpeg",
-    "precioBaseUSD": 30.0
-  },
-  {
-    "id": "jordan-10",
-    "marca": "Jordan",
-    "modelo": "Air Jordan 1 Low",
-    "detalle": "Negro Charol / Blanco",
-    "precioUSD": null,
-    "tallas": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40"
-    ],
-    "imagen": "assets/shoes/jordan-10.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-03 at 11.14.05 AM.jpeg",
     "precioBaseUSD": 25.0
   },
   {
@@ -209,7 +79,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/jordan-12.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.52 PM (2).jpeg",
-    "precioBaseUSD": 30.0
+    "precioBaseUSD": 30.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "jordan-13",
@@ -218,6 +89,10 @@ window.CATALOG_PRODUCTS = [
     "detalle": "Negro Charol / Blanco",
     "precioUSD": null,
     "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
       "40",
       "41",
       "42",
@@ -226,7 +101,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/jordan-13.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-07 at 11.55.33 AM (1).jpeg",
-    "precioBaseUSD": 25.0
+    "precioBaseUSD": 25.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "jordan-14",
@@ -238,11 +114,17 @@ window.CATALOG_PRODUCTS = [
       "36",
       "37",
       "38",
-      "39"
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
     ],
     "imagen": "assets/shoes/jordan-14.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-07 at 11.55.33 AM.jpeg",
-    "precioBaseUSD": 25.0
+    "precioBaseUSD": 25.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "jordan-15",
@@ -259,7 +141,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/jordan-15.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-07 at 12.35.44 PM.jpeg",
-    "precioBaseUSD": 25.0
+    "precioBaseUSD": 25.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "jordan-16",
@@ -279,29 +162,16 @@ window.CATALOG_PRODUCTS = [
     "precioBaseUSD": 25.0
   },
   {
-    "id": "jordan-17",
-    "marca": "Jordan",
-    "modelo": "Air Jordan 1 Mid",
-    "detalle": "Azul / Blanco / Naranja",
-    "precioUSD": null,
-    "tallas": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40"
-    ],
-    "imagen": "assets/shoes/jordan-17.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.51 AM (4).jpeg",
-    "precioBaseUSD": 25.0
-  },
-  {
     "id": "jordan-18",
     "marca": "Jordan",
     "modelo": "Air Jordan 1 Mid",
     "detalle": "Azul / Blanco / Naranja / Bota",
     "precioUSD": null,
     "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
       "40",
       "41",
       "42",
@@ -310,7 +180,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/jordan-18.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.49 PM.jpeg",
-    "precioBaseUSD": 25.0
+    "precioBaseUSD": 25.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "jordan-19",
@@ -613,23 +484,6 @@ window.CATALOG_PRODUCTS = [
     "precioBaseUSD": 25.0
   },
   {
-    "id": "adidas-06",
-    "marca": "Adidas",
-    "modelo": "Samba Jane",
-    "detalle": "Blanco / Celeste / Suela Caramelo",
-    "precioUSD": null,
-    "tallas": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40"
-    ],
-    "imagen": "assets/shoes/adidas-06.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.58 PM (1).jpeg",
-    "precioBaseUSD": 25.0
-  },
-  {
     "id": "adidas-07",
     "marca": "Adidas",
     "modelo": "Samba Jane",
@@ -715,23 +569,6 @@ window.CATALOG_PRODUCTS = [
     "precioBaseUSD": 25.0
   },
   {
-    "id": "adidas-12",
-    "marca": "Adidas",
-    "modelo": "Samba Jane",
-    "detalle": "Blanco / Negro / Suela Gum",
-    "precioUSD": null,
-    "tallas": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40"
-    ],
-    "imagen": "assets/shoes/adidas-12.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.24.00 PM.jpeg",
-    "precioBaseUSD": 25.0
-  },
-  {
     "id": "adidas-13",
     "marca": "Adidas",
     "modelo": "Samba Mule",
@@ -801,24 +638,6 @@ window.CATALOG_PRODUCTS = [
     "precioBaseUSD": 25.0
   },
   {
-    "id": "adidas-17",
-    "marca": "Adidas",
-    "modelo": "Superstar Neighborhood",
-    "detalle": "Blanco / Gris Gamuza / Negro",
-    "precioUSD": null,
-    "tallas": [
-      "40",
-      "41",
-      "42",
-      "43",
-      "44",
-      "45"
-    ],
-    "imagen": "assets/shoes/adidas-17.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.08.19 AM (2).jpeg",
-    "precioBaseUSD": 25.0
-  },
-  {
     "id": "adidas-18",
     "marca": "Adidas",
     "modelo": "Superstar x NEIGHBORHOOD",
@@ -852,7 +671,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/adidas-19.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.55 PM (1).jpeg",
-    "precioBaseUSD": 25.0
+    "precioBaseUSD": 25.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "adidas-20",
@@ -872,23 +692,6 @@ window.CATALOG_PRODUCTS = [
     "precioBaseUSD": 30.0
   },
   {
-    "id": "adidas-21",
-    "marca": "Adidas",
-    "modelo": "Terrex Freehiker SL GORE-TEX",
-    "detalle": "Negro / Trail Outdoor",
-    "precioUSD": null,
-    "tallas": [
-      "40",
-      "41",
-      "42",
-      "43",
-      "44"
-    ],
-    "imagen": "assets/shoes/adidas-21.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.48 AM (1).jpeg",
-    "precioBaseUSD": 30.0
-  },
-  {
     "id": "adidas-22",
     "marca": "Adidas",
     "modelo": "Terrex Freehiker SL GORE-TEX",
@@ -903,7 +706,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/adidas-22.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.48 AM (2).jpeg",
-    "precioBaseUSD": 30.0
+    "precioBaseUSD": 30.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "adidas-23",
@@ -938,24 +742,6 @@ window.CATALOG_PRODUCTS = [
     "imagen": "assets/shoes/adidas-24.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.48 PM.jpeg",
     "precioBaseUSD": 25.0
-  },
-  {
-    "id": "nike-01",
-    "marca": "Nike",
-    "modelo": "A'One",
-    "detalle": "Naranja / Amarillo / Suela Amarilla",
-    "precioUSD": null,
-    "tallas": [
-      "40",
-      "41",
-      "42",
-      "43",
-      "44",
-      "45"
-    ],
-    "imagen": "assets/shoes/nike-01.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-03 at 1.56.29 PM (2).jpeg",
-    "precioBaseUSD": 35.0
   },
   {
     "id": "nike-02",
@@ -1008,7 +794,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/nike-04.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.52 PM.jpeg",
-    "precioBaseUSD": 35.0
+    "precioBaseUSD": 35.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "nike-05",
@@ -1033,17 +820,6 @@ window.CATALOG_PRODUCTS = [
     "precioBaseUSD": 25.0
   },
   {
-    "id": "nike-06",
-    "marca": "Nike",
-    "modelo": "Air Force 1 Low NOCTA",
-    "detalle": "Blanco / Cuero Texturizado",
-    "precioUSD": null,
-    "tallas": [],
-    "imagen": "assets/shoes/nike-06.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-02 at 12.06.47 PM.jpeg",
-    "precioBaseUSD": null
-  },
-  {
     "id": "nike-07",
     "marca": "Nike",
     "modelo": "Air Force 1 Low NOCTA Certified Lover Boy",
@@ -1063,7 +839,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/nike-07.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.01.46 AM.jpeg",
-    "precioBaseUSD": 35.0
+    "precioBaseUSD": 35.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "nike-08",
@@ -1086,46 +863,17 @@ window.CATALOG_PRODUCTS = [
     "precioBaseUSD": 70.0
   },
   {
-    "id": "nike-09",
-    "marca": "Nike",
-    "modelo": "Air Max",
-    "detalle": "Azul / Negro / Blanco / Suela Crema Salpicada",
-    "precioUSD": null,
-    "tallas": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40"
-    ],
-    "imagen": "assets/shoes/nike-09.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-03 at 1.56.29 PM (1).jpeg",
-    "precioBaseUSD": 30.0
-  },
-  {
-    "id": "nike-10",
-    "marca": "Nike",
-    "modelo": "Air Max",
-    "detalle": "Azul / Negro / Blanco / Urbano",
-    "precioUSD": null,
-    "tallas": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40"
-    ],
-    "imagen": "assets/shoes/nike-10.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.52 PM (1).jpeg",
-    "precioBaseUSD": 25.0
-  },
-  {
     "id": "nike-11",
     "marca": "Nike",
     "modelo": "Air Max",
     "detalle": "Azul / Negro / Blanco / Suela Salpicada",
     "precioUSD": null,
     "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
       "42",
       "43",
       "44",
@@ -1133,7 +881,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/nike-11.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-07 at 12.35.44 PM (3).jpeg",
-    "precioBaseUSD": 30.0
+    "precioBaseUSD": 30.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "nike-12",
@@ -1225,23 +974,6 @@ window.CATALOG_PRODUCTS = [
     "precioBaseUSD": 30.0
   },
   {
-    "id": "nike-17",
-    "marca": "Nike",
-    "modelo": "SB Dunk Low",
-    "detalle": "Azul Celeste / Suela Gum",
-    "precioUSD": null,
-    "tallas": [
-      "40",
-      "41",
-      "42",
-      "43",
-      "44"
-    ],
-    "imagen": "assets/shoes/nike-17.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.51 AM.jpeg",
-    "precioBaseUSD": 30.0
-  },
-  {
     "id": "nike-18",
     "marca": "Nike",
     "modelo": "SB Dunk Low",
@@ -1252,11 +984,16 @@ window.CATALOG_PRODUCTS = [
       "37",
       "38",
       "39",
-      "40"
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
     ],
     "imagen": "assets/shoes/nike-18.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-03 at 11.14.05 AM (1).jpeg",
-    "precioBaseUSD": 25.0
+    "precioBaseUSD": 25.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "nike-19",
@@ -1268,28 +1005,13 @@ window.CATALOG_PRODUCTS = [
       "36",
       "37",
       "38",
-      "39"
-    ],
-    "imagen": "assets/shoes/nike-19.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-07 at 11.02.26 AM (2).jpeg",
-    "precioBaseUSD": 35.0
-  },
-  {
-    "id": "nike-20",
-    "marca": "Nike",
-    "modelo": "SB Dunk Low Pro",
-    "detalle": "Blanco / Negro / Suela Goma",
-    "precioUSD": null,
-    "tallas": [
-      "36",
-      "37",
-      "38",
       "39",
       "40"
     ],
-    "imagen": "assets/shoes/nike-20.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-01 at 9.08.18 AM.jpeg",
-    "precioBaseUSD": 25.0
+    "imagen": "assets/shoes/nike-19.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-07 at 11.02.26 AM (2).jpeg",
+    "precioBaseUSD": 35.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "nike-21",
@@ -1357,25 +1079,6 @@ window.CATALOG_PRODUCTS = [
     "precioBaseUSD": 25.0
   },
   {
-    "id": "on-running-03",
-    "marca": "On Running",
-    "modelo": "Cloudtilt x Loewe",
-    "detalle": "Negro Monocromático / Tejido",
-    "precioUSD": null,
-    "tallas": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40",
-      "41",
-      "42"
-    ],
-    "imagen": "assets/shoes/on-running-03.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.54 PM (2).jpeg",
-    "precioBaseUSD": 70.0
-  },
-  {
     "id": "on-running-04",
     "marca": "On Running",
     "modelo": "Cloudtilt x Loewe",
@@ -1410,23 +1113,6 @@ window.CATALOG_PRODUCTS = [
     "precioBaseUSD": 30.0
   },
   {
-    "id": "on-running-06",
-    "marca": "On Running",
-    "modelo": "Cloudventure x Loewe",
-    "detalle": "Negro / Gris / Suela Crema",
-    "precioUSD": null,
-    "tallas": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40"
-    ],
-    "imagen": "assets/shoes/on-running-06.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.53 PM (1).jpeg",
-    "precioBaseUSD": 35.0
-  },
-  {
     "id": "on-running-07",
     "marca": "On Running",
     "modelo": "Cloudventure x Loewe",
@@ -1441,7 +1127,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/on-running-07.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-07 at 11.02.27 AM (1).jpeg",
-    "precioBaseUSD": 30.0
+    "precioBaseUSD": 30.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "crocs-01",
@@ -1531,23 +1218,6 @@ window.CATALOG_PRODUCTS = [
     "precioBaseUSD": 25.0
   },
   {
-    "id": "new-balance-01",
-    "marca": "New Balance",
-    "modelo": "DynaSoft Nitrel v5",
-    "detalle": "Negro / Gris / Suela Crema y Rosa Trail",
-    "precioUSD": null,
-    "tallas": [
-      "40",
-      "41",
-      "42",
-      "43",
-      "44"
-    ],
-    "imagen": "assets/shoes/new-balance-01.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.53 AM.jpeg",
-    "precioBaseUSD": 35.0
-  },
-  {
     "id": "new-balance-02",
     "marca": "New Balance",
     "modelo": "DynaSoft Nitrel v5",
@@ -1562,7 +1232,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/new-balance-02.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-07 at 11.02.26 AM.jpeg",
-    "precioBaseUSD": 30.0
+    "precioBaseUSD": 30.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "new-balance-03",
@@ -1707,23 +1378,6 @@ window.CATALOG_PRODUCTS = [
     "precioBaseUSD": 30.0
   },
   {
-    "id": "fessura-01",
-    "marca": "Fessura",
-    "modelo": "Elastic Band Slip-On",
-    "detalle": "Negro / Bandas Elásticas Intercambiables (Rojo y Blanco)",
-    "precioUSD": null,
-    "tallas": [
-      "36",
-      "37",
-      "38",
-      "39",
-      "40"
-    ],
-    "imagen": "assets/shoes/fessura-01.jpeg",
-    "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.53 AM (4).jpeg",
-    "precioBaseUSD": 30.0
-  },
-  {
     "id": "fessura-02",
     "marca": "Fessura",
     "modelo": "Original Elastic Band",
@@ -1738,7 +1392,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/fessura-02.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-04 at 3.23.54 PM (1).jpeg",
-    "precioBaseUSD": 30.0
+    "precioBaseUSD": 30.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "vans-01",
@@ -2176,7 +1831,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/adidas-25.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-08 at 9.42.37 AM.jpeg",
-    "precioBaseUSD": 25.0
+    "precioBaseUSD": 25.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "adidas-26",
@@ -2193,7 +1849,8 @@ window.CATALOG_PRODUCTS = [
     ],
     "imagen": "assets/shoes/adidas-26.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-08 at 9.52.47 AM.jpeg",
-    "precioBaseUSD": 25.0
+    "precioBaseUSD": 25.0,
+    "badge": "Llegaron más"
   },
   {
     "id": "jordan-31",
