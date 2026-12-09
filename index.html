@@ -716,7 +716,7 @@
       catalogView.classList.add("hidden");
       catalogView.classList.remove("flex");
       brandLandingView.classList.remove("hidden");
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.scrollTo(0, 0);
     }
 
     function openBrandCatalog(brandId) {
@@ -731,7 +731,7 @@
 
       renderBrandFilterBar();
       renderCatalog();
-      window.scrollTo({ top: 0, behavior: "smooth" });
+      window.scrollTo(0, 0);
     }
 
     /* =====================================================================
@@ -1095,11 +1095,15 @@
       const btn = e.target.closest(".brand-pill");
       if (!btn) return;
       const selected = btn.dataset.brand;
-      if (selected === state.marcaActiva) return;
+      if (selected === state.marcaActiva) {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+        return;
+      }
 
       state.marcaActiva = selected;
       renderBrandFilterBar();
       renderCatalog();
+      window.scrollTo(0, 0);
     });
 
     catalogSearchEl.addEventListener("input", (e) => {
