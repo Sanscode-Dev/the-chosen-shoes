@@ -1821,5 +1821,396 @@ window.CATALOG_PRODUCTS = [
     "imagen": "assets/shoes/otras-marcas-02.jpeg",
     "archivoOrigen": "WhatsApp Image 2026-12-02 at 1.48.47 AM (1).jpeg",
     "precioBaseUSD": 30.0
+  },
+  {
+    "id": "nike-23",
+    "marca": "Nike",
+    "modelo": "Air Force 1 Low",
+    "detalle": "Negro mate (Triple Black) con swoosh brillante, lengüeta de malla y puntera perforada",
+    "precioUSD": null,
+    "tallas": [
+      "36",
+      "37",
+      "38"
+    ],
+    "imagen": "assets/shoes/nike-23.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 10.07.41 AM.jpeg",
+    "precioBaseUSD": 35.0
+  },
+  {
+    "id": "nike-24",
+    "marca": "Nike",
+    "modelo": "ACG Zegama",
+    "detalle": "Gris piedra y gris oscuro con suela Vibram, diseño trail All Conditions Gear",
+    "precioUSD": null,
+    "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43"
+    ],
+    "imagen": "assets/shoes/nike-24.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 10.07.42 AM (1).jpeg",
+    "precioBaseUSD": 35.0
+  },
+  {
+    "id": "nike-25",
+    "marca": "Nike",
+    "modelo": "Ultrafly Trail",
+    "detalle": "Negro con swoosh plateado reflectivo, entresuela ZoomX blanca y suela Vibram",
+    "precioUSD": null,
+    "tallas": [
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "imagen": "assets/shoes/nike-25.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 10.07.42 AM (2).jpeg",
+    "precioBaseUSD": 35.0
+  },
+  {
+    "id": "nike-26",
+    "marca": "Nike",
+    "modelo": "ACG Zegama",
+    "detalle": "Negro y blanco con suela Vibram, diseño trail All Conditions Gear",
+    "precioUSD": null,
+    "tallas": [
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "imagen": "assets/shoes/nike-26.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 10.07.42 AM.jpeg",
+    "precioBaseUSD": 35.0
+  },
+  {
+    "id": "nike-27",
+    "marca": "Nike",
+    "modelo": "Mind 002",
+    "detalle": "Lila grisáceo perforado con swoosh plateado y nodos sensoriales naranjas en la suela",
+    "precioUSD": null,
+    "tallas": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "imagen": "assets/shoes/nike-27.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 10.10.41 AM (1).jpeg",
+    "precioBaseUSD": 25.0
+  },
+  {
+    "id": "nike-28",
+    "marca": "Nike",
+    "modelo": "Air Max Plus (TN)",
+    "detalle": "Blanco (Triple White) de malla con estructura ondulada y etiqueta Foot Locker",
+    "precioUSD": null,
+    "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "imagen": "assets/shoes/nike-28.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 10.10.41 AM (2).jpeg",
+    "precioBaseUSD": 25.0
+  },
+  {
+    "id": "nike-29",
+    "marca": "Nike",
+    "modelo": "Mind 002",
+    "detalle": "Negro perforado con swoosh metálico y nodos sensoriales naranjas en la suela",
+    "precioUSD": null,
+    "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "imagen": "assets/shoes/nike-29.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 10.10.41 AM.jpeg",
+    "precioBaseUSD": 25.0
+  },
+  {
+    "id": "under-armour-01",
+    "marca": "Under Armour",
+    "modelo": "Explor Trail",
+    "detalle": "Negro con acentos blancos en la entresuela, diseño trail y cordones elásticos con ajuste rápido",
+    "precioUSD": null,
+    "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "imagen": "assets/shoes/under-armour-01.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 10.11.46 AM.jpeg",
+    "precioBaseUSD": 30.0
+  },
+  {
+    "id": "under-armour-02",
+    "marca": "Under Armour",
+    "modelo": "Explor Trail",
+    "detalle": "Beige arena con detalles negros, diseño trail y cordones elásticos con ajuste rápido",
+    "precioUSD": null,
+    "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "imagen": "assets/shoes/under-armour-02.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 10.19.35 AM.jpeg",
+    "precioBaseUSD": 30.0
+  },
+  {
+    "id": "under-armour-03",
+    "marca": "Under Armour",
+    "modelo": "Explor Trail",
+    "detalle": "Blanco con detalles grises y suela negra, diseño trail y cordones elásticos con ajuste rápido",
+    "precioUSD": null,
+    "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "imagen": "assets/shoes/under-armour-03.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 10.19.36 AM.jpeg",
+    "precioBaseUSD": 30.0
+  },
+  {
+    "id": "on-running-08",
+    "marca": "On Running",
+    "modelo": "Cloudsurfer",
+    "detalle": "Gris y negro con talón rojo/fucsia, cordones blancos y suela CloudTec Phase blanca",
+    "precioUSD": null,
+    "tallas": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "imagen": "assets/shoes/on-running-08.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 10.33.37 AM.jpeg",
+    "precioBaseUSD": 30.0
+  },
+  {
+    "id": "under-armour-04",
+    "marca": "Under Armour",
+    "modelo": "Storm Proof Tactical Boot",
+    "detalle": "Botas tácticas altas en color negro mate con etiqueta 'STORM PROOF', puntera texturizada en cuadrícula, ganchos de ajuste rápido y suela robusta de tacos gruesos.",
+    "precioUSD": null,
+    "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "imagen": "assets/shoes/under-armour-04.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 10.33.39 AM (1).jpeg",
+    "precioBaseUSD": 40.0
+  },
+  {
+    "id": "new-balance-05",
+    "marca": "New Balance",
+    "modelo": "Fresh Foam X 1080",
+    "detalle": "Tenis de running en malla negra con logo N delineado en blanco, lengüeta 'NB 1080' y entresuela gruesa bicolor blanco y negro.",
+    "precioUSD": null,
+    "tallas": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "imagen": "assets/shoes/new-balance-05.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 10.33.39 AM.jpeg",
+    "precioBaseUSD": 30.0
+  },
+  {
+    "id": "nike-30",
+    "marca": "Nike",
+    "modelo": "LeBron Witness 9 (South Beach)",
+    "detalle": "Tenis de baloncesto en color turquesa menta con paneles verticales acanalados, Swoosh dorado, mini Swoosh en la puntera, forro interior rosa fucsia y suela verde menta con detalle negro en el talón.",
+    "precioUSD": null,
+    "tallas": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "imagen": "assets/shoes/nike-30.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 11.30.30 AM.jpeg",
+    "precioBaseUSD": 35.0
+  },
+  {
+    "id": "nike-31",
+    "marca": "Nike",
+    "modelo": "Vomero Premium x Renegade",
+    "detalle": "Tenis de running maximalistas en marrón oscuro con gráficos laterales 'RENEGADE' y 'AIR' con Swoosh, y entresuela alta ZoomX / Air Zoom con cápsulas en naranja brillante.",
+    "precioUSD": null,
+    "tallas": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "imagen": "assets/shoes/nike-31.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 4.45.25 PM (1).jpeg",
+    "precioBaseUSD": 30.0
+  },
+  {
+    "id": "asics-03",
+    "marca": "ASICS",
+    "modelo": "GEL-Contend",
+    "detalle": "Tenis deportivos en malla gris claro con franjas laterales negras, cuello interior negro, etiqueta Ortholite y suela gris.",
+    "precioUSD": null,
+    "tallas": [
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44"
+    ],
+    "imagen": "assets/shoes/asics-03.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 4.45.25 PM.jpeg",
+    "precioBaseUSD": 30.0
+  },
+  {
+    "id": "jordan-30",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 1 Low OG SP x Travis Scott (Shy Pink)",
+    "detalle": "Tenis de corte bajo en tonos crema, gris claro y rosa pastel, con Swoosh invertido rosa, entresuela crema envejecida, suela rosa y cordones extra en rosa, marrón y blanco.",
+    "precioUSD": null,
+    "tallas": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "imagen": "assets/shoes/jordan-30.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 4.59.48 PM.jpeg",
+    "precioBaseUSD": 45.0
+  },
+  {
+    "id": "nike-32",
+    "marca": "Nike",
+    "modelo": "Dunk Low (Panda)",
+    "detalle": "Tenis clásicos de corte bajo en cuero blanco y negro con entresuela blanca y suela negra.",
+    "precioUSD": null,
+    "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "imagen": "assets/shoes/nike-32.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 6.05.56 PM.jpeg",
+    "precioBaseUSD": 35.0
+  },
+  {
+    "id": "nike-33",
+    "marca": "Nike",
+    "modelo": "Air Max Plus (Triple Black)",
+    "detalle": "Tenis en color negro total con malla negra, jaula brillante en relieve, entresuela negra con cámaras Air visibles y emblema Tn amarillo en el talón.",
+    "precioUSD": null,
+    "tallas": [
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "imagen": "assets/shoes/nike-33.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 9.42.37 AM (1).jpeg",
+    "precioBaseUSD": 30.0
+  },
+  {
+    "id": "adidas-25",
+    "marca": "Adidas",
+    "modelo": "Samba Jane",
+    "detalle": "Tenis estilo Mary Jane en cuero blanco con correa de velcro superior, tres franjas negras, texto 'SAMBA' dorado y suela de goma caramelo.",
+    "precioUSD": null,
+    "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "imagen": "assets/shoes/adidas-25.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 9.42.37 AM.jpeg",
+    "precioBaseUSD": 25.0
+  },
+  {
+    "id": "adidas-26",
+    "marca": "Adidas",
+    "modelo": "Samba Jane",
+    "detalle": "Tenis estilo Mary Jane en cuero blanco con puntera de gamuza gris claro, correa de velcro, tres franjas y talón en azul celeste pastel y suela de goma caramelo.",
+    "precioUSD": null,
+    "tallas": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40"
+    ],
+    "imagen": "assets/shoes/adidas-26.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 9.52.47 AM.jpeg",
+    "precioBaseUSD": 25.0
+  },
+  {
+    "id": "jordan-31",
+    "marca": "Jordan",
+    "modelo": "Air Jordan 3 Retro x J Balvin (Medellín Sunset)",
+    "detalle": "Tenis en cuero blanco crema con estampado elefante gris en puntera y talón, ojales y Jumpman amarillos, y degradado atardecer rojo-naranja-negro en el talón.",
+    "precioUSD": null,
+    "tallas": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45"
+    ],
+    "imagen": "assets/shoes/jordan-31.jpeg",
+    "archivoOrigen": "WhatsApp Image 2026-12-08 at 9.56.50 AM.jpeg",
+    "precioBaseUSD": 30.0
   }
 ];
